@@ -1,0 +1,545 @@
+[
+  {
+    "env": "theorem",
+    "source": "quartic-liouville-sources/manuscript/introduction.tex",
+    "start": 38,
+    "end": 55,
+    "labels": [
+      "thm:main",
+      "eq:B",
+      "eq:main-C",
+      "eq:main-AP"
+    ],
+    "caption": "The quartic bound",
+    "refs": [],
+    "pdf": "quartic-liouville.pdf",
+    "page": 3,
+    "number": "Theorem 1.1",
+    "sha256": "cd0dd60dfed3b46b7d677c053c8b8d554b1e1ef47a969fc61b4d47670c4e109f"
+  },
+  {
+    "env": "corollary",
+    "source": "quartic-liouville-sources/manuscript/introduction.tex",
+    "start": 64,
+    "end": 78,
+    "labels": [
+      "cor:sign-masses"
+    ],
+    "caption": "Both signs and four-letter words",
+    "refs": [
+      "eq:def-C"
+    ],
+    "pdf": "quartic-liouville.pdf",
+    "page": 3,
+    "number": "Corollary 1.2",
+    "sha256": "871500107a64b335cdafd74104d15e0395adfe04d677a0290ce4469d350c6016"
+  },
+  {
+    "env": "theorem",
+    "source": "quartic-liouville-sources/manuscript/introduction.tex",
+    "start": 102,
+    "end": 124,
+    "labels": [
+      "thm:patterns-intro"
+    ],
+    "caption": "Short sign words",
+    "refs": [],
+    "pdf": "quartic-liouville.pdf",
+    "page": 4,
+    "number": "Theorem 1.3",
+    "sha256": "a80d4541b535740b27c45f33975f2cb5a120cef252a93a83834cc18aad735f7a"
+  },
+  {
+    "env": "theorem",
+    "source": "quartic-liouville-sources/manuscript/introduction.tex",
+    "start": 148,
+    "end": 156,
+    "labels": [
+      "thm:entropy-intro",
+      "eq:entropy-intro"
+    ],
+    "caption": "Entropy required by a quartic bias",
+    "refs": [],
+    "pdf": "quartic-liouville.pdf",
+    "page": 5,
+    "number": "Theorem 1.4",
+    "sha256": "a8ffd7d500cc54be80e7ea48b52ea12b8770854ef4c45475c8d7f14418e463b3"
+  },
+  {
+    "env": "proposition",
+    "source": "quartic-liouville-sources/manuscript/dyadic.tex",
+    "start": 56,
+    "end": 74,
+    "labels": [
+      "prop:dyadic-faces"
+    ],
+    "caption": "Oriented laws at the two endpoints",
+    "refs": [],
+    "pdf": "quartic-liouville.pdf",
+    "page": 8,
+    "number": "Proposition 2.1",
+    "sha256": "9d6c0615adfb3fd696652e400bb15d93cb4bdfe02e092553c19e75c2d518a4c7"
+  },
+  {
+    "env": "corollary",
+    "source": "quartic-liouville-sources/manuscript/dyadic.tex",
+    "start": 135,
+    "end": 143,
+    "labels": [
+      "cor:dyadic-class-defect"
+    ],
+    "caption": "Majority defect on a fixed origin class",
+    "refs": [],
+    "pdf": "quartic-liouville.pdf",
+    "page": 9,
+    "number": "Corollary 2.2",
+    "sha256": "ba1b54c6739ec9160e9c464892e63593953ea9f745ac26b2bbffc59d3d888056"
+  },
+  {
+    "env": "lemma",
+    "source": "quartic-liouville-sources/manuscript/core.tex",
+    "start": 23,
+    "end": 40,
+    "labels": [
+      "lem:stationary-lift"
+    ],
+    "caption": "An arithmetic law on every affine line",
+    "refs": [],
+    "pdf": "quartic-liouville.pdf",
+    "page": 9,
+    "number": "Lemma 3.1",
+    "sha256": "6d81fa7168ef68fc7529b04e904a64971301e2c7d3507f23475d6d820f308ed9"
+  },
+  {
+    "env": "proposition",
+    "source": "quartic-liouville-sources/manuscript/core.tex",
+    "start": 107,
+    "end": 122,
+    "labels": [
+      "prop:total-ergodic-transfer",
+      "eq:ergodic-four-term"
+    ],
+    "caption": "Reduction to totally ergodic systems",
+    "refs": [],
+    "pdf": "quartic-liouville.pdf",
+    "page": 10,
+    "number": "Proposition 3.2",
+    "sha256": "256f9a8623abba0fd38fb5678baa108e28dad709d0a5dc1ce57557ac7a35006b"
+  },
+  {
+    "env": "lemma",
+    "source": "quartic-liouville-sources/manuscript/core.tex",
+    "start": 167,
+    "end": 176,
+    "labels": [
+      "lem:fourth-fourier",
+      "eq:fourth-fourier"
+    ],
+    "caption": "A fourth Fourier moment on a connected group",
+    "refs": [],
+    "pdf": "quartic-liouville.pdf",
+    "page": 11,
+    "number": "Lemma 4.1",
+    "sha256": "c96a2cbf320f0cbf0e1f17ecec28db88d628cf53f56635a5d4b3c6ff87167d50"
+  },
+  {
+    "env": "proposition",
+    "source": "quartic-liouville-sources/manuscript/core.tex",
+    "start": 221,
+    "end": 230,
+    "labels": [
+      "prop:vertical-error",
+      "eq:geometric-bound"
+    ],
+    "caption": "Reduction with the norm-dependent error",
+    "refs": [
+      "eq:ergodic-four-term"
+    ],
+    "pdf": "quartic-liouville.pdf",
+    "page": 12,
+    "number": "Proposition 4.2",
+    "sha256": "dd3aaf9d90b78004cefe994ac481952f46316866b4dace57ce0c9106b75bb0e8"
+  },
+  {
+    "env": "lemma",
+    "source": "quartic-liouville-sources/manuscript/core.tex",
+    "start": 312,
+    "end": 316,
+    "labels": [
+      "lem:circle-reduction"
+    ],
+    "caption": "It suffices to use the circle",
+    "refs": [
+      "eq:geometric-bound"
+    ],
+    "pdf": "quartic-liouville.pdf",
+    "page": 13,
+    "number": "Lemma 4.3",
+    "sha256": "979b276859514ca0daf3ad0b02d8ed486a0d2997f9cffaad0a62729d39b3641e"
+  },
+  {
+    "env": "proposition",
+    "source": "quartic-liouville-sources/manuscript/certificate.tex",
+    "start": 268,
+    "end": 277,
+    "labels": [
+      "prop:certified-circle"
+    ],
+    "caption": "Certified circle estimate",
+    "refs": [],
+    "pdf": "quartic-liouville.pdf",
+    "page": 17,
+    "number": "Proposition 5.1",
+    "sha256": "4a526fa016b72c9180a31cbaf31e531cd3237f56e1076613b59b2a75c208ecb0"
+  },
+  {
+    "env": "lemma",
+    "source": "quartic-liouville-sources/manuscript/consequences.tex",
+    "start": 23,
+    "end": 33,
+    "labels": [
+      "lem:five-walsh",
+      "eq:five-walsh"
+    ],
+    "caption": "The five-letter distribution",
+    "refs": [],
+    "pdf": "quartic-liouville.pdf",
+    "page": 18,
+    "number": "Lemma 6.1",
+    "sha256": "d027653fce46bdf88bd477630cf1fc1a351b0568d11ef4b5376721a18700a1b9"
+  },
+  {
+    "env": "proposition",
+    "source": "quartic-liouville-sources/manuscript/consequences.tex",
+    "start": 80,
+    "end": 94,
+    "labels": [
+      "prop:sixteen-words"
+    ],
+    "caption": "Quantitative bounds for sixteen specified words",
+    "refs": [],
+    "pdf": "quartic-liouville.pdf",
+    "page": 19,
+    "number": "Proposition 6.2",
+    "sha256": "3d651674b71fc54fb1f70eeb4ac4e7e6aa05f27e72b0e025f8f50e49a6e8c253"
+  },
+  {
+    "env": "theorem",
+    "source": "quartic-liouville-sources/manuscript/consequences.tex",
+    "start": 214,
+    "end": 224,
+    "labels": [
+      "thm:twenty-six",
+      "eq:twenty-six-threshold"
+    ],
+    "caption": "Twenty-six five-letter words",
+    "refs": [],
+    "pdf": "quartic-liouville.pdf",
+    "page": 20,
+    "number": "Theorem 6.3",
+    "sha256": "a1748fe54b3dd926e9a0ec9bbff7b5ec61f1c086acc11e8c8b334b7b0b35e2df"
+  },
+  {
+    "env": "theorem",
+    "source": "quartic-liouville-sources/manuscript/consequences.tex",
+    "start": 263,
+    "end": 276,
+    "labels": [
+      "thm:forty-four",
+      "eq:forty-four-general"
+    ],
+    "caption": "Forty-four six-letter words",
+    "refs": [],
+    "pdf": "quartic-liouville.pdf",
+    "page": 21,
+    "number": "Theorem 7.1",
+    "sha256": "b0f2729298538c139aac4b71f9f7604f6571a9f0ba10dc087ecad0c8e29b6fe2"
+  },
+  {
+    "env": "theorem",
+    "source": "quartic-liouville-sources/manuscript/consequences.tex",
+    "start": 442,
+    "end": 452,
+    "labels": [
+      "thm:step-five"
+    ],
+    "caption": "Twenty-eight words from the earlier quartic bound",
+    "refs": [],
+    "pdf": "quartic-liouville.pdf",
+    "page": 23,
+    "number": "Theorem 8.1",
+    "sha256": "0fc25863e17d2b1489cd2b48ec1fa48ad45cbdbd01bf625366eda0a9f2c38c66"
+  },
+  {
+    "env": "corollary",
+    "source": "quartic-liouville-sources/manuscript/consequences.tex",
+    "start": 603,
+    "end": 610,
+    "labels": [
+      "cor:step-five-sharp"
+    ],
+    "caption": "Improved threshold",
+    "refs": [],
+    "pdf": "quartic-liouville.pdf",
+    "page": 25,
+    "number": "Corollary 8.2",
+    "sha256": "c0677de46e060f44d59af1abcfbef6cc100483594ccbeb6544a68b7d703c0df8"
+  },
+  {
+    "env": "theorem",
+    "source": "quartic-liouville-sources/manuscript/consequences.tex",
+    "start": 645,
+    "end": 654,
+    "labels": [
+      "thm:entropy-cost"
+    ],
+    "caption": "",
+    "refs": [],
+    "pdf": "quartic-liouville.pdf",
+    "page": 26,
+    "number": "Theorem 9.1",
+    "sha256": "eff02dc1d168acbdea04b9be1393f19ce2377e5ec5b621a964bc4c9da807109c"
+  },
+  {
+    "env": "lemma",
+    "source": "quartic-liouville-sources/manuscript/entropy_bridge.tex",
+    "start": 22,
+    "end": 31,
+    "labels": [
+      "lem:hk-power-module"
+    ],
+    "caption": "Powers, restrictions, and factor maps",
+    "refs": [],
+    "pdf": "quartic-liouville.pdf",
+    "page": 28,
+    "number": "Lemma 9.2",
+    "sha256": "62dbb726fb06f99c1d631435b77521e3ccb90b1045b315323454b9cdff8dee77"
+  },
+  {
+    "env": "lemma",
+    "source": "quartic-liouville-sources/manuscript/entropy_bridge.tex",
+    "start": 59,
+    "end": 64,
+    "labels": [
+      "lem:clock-independence"
+    ],
+    "caption": "Division and independence of one site from the clock",
+    "refs": [],
+    "pdf": "quartic-liouville.pdf",
+    "page": 28,
+    "number": "Lemma 9.3",
+    "sha256": "1094b306ffa8880a58e955bbdf056fef4d281a18b2c88ebf1e488d2dcae352e5"
+  },
+  {
+    "env": "lemma",
+    "source": "quartic-liouville-sources/manuscript/entropy_bridge.tex",
+    "start": 130,
+    "end": 140,
+    "labels": [
+      "lem:original-component-centering"
+    ],
+    "caption": "Centring on all finite cyclic components",
+    "refs": [],
+    "pdf": "quartic-liouville.pdf",
+    "page": 29,
+    "number": "Lemma 9.4",
+    "sha256": "465c796a48622b21c38215e4f6ad3cc01c7de345f56c1a239536e1a1c2e4c26b"
+  },
+  {
+    "env": "lemma",
+    "source": "quartic-liouville-sources/manuscript/entropy_bridge.tex",
+    "start": 161,
+    "end": 174,
+    "labels": [
+      "lem:original-factor-transfer"
+    ],
+    "caption": "Characteristic-factor transfer inside the original law",
+    "refs": [],
+    "pdf": "quartic-liouville.pdf",
+    "page": 30,
+    "number": "Lemma 9.5",
+    "sha256": "767d0918e28778e13a269707254ddd5b6b6843e7f35cfa2a32cab62cd9b998ec"
+  },
+  {
+    "env": "proposition",
+    "source": "quartic-liouville-sources/manuscript/entropy_bridge.tex",
+    "start": 204,
+    "end": 221,
+    "labels": [
+      "prop:original-entropy-transfer"
+    ],
+    "caption": "Transfer of the fibre costs",
+    "refs": [],
+    "pdf": "quartic-liouville.pdf",
+    "page": 30,
+    "number": "Proposition 9.6",
+    "sha256": "2bfd388854b4d6726563f52187badd9a27b16538cc9880d6625b3776a73e2e34"
+  },
+  {
+    "env": "lemma",
+    "source": "quartic-liouville-sources/manuscript/ordinary.tex",
+    "start": 13,
+    "end": 37,
+    "labels": [
+      "lem:abel-isotopy",
+      "eq:ratio-isotopy",
+      "eq:all-windows-bound"
+    ],
+    "caption": "A transfer under fixed-ratio isotopy",
+    "refs": [],
+    "pdf": "quartic-liouville.pdf",
+    "page": 32,
+    "number": "Lemma 10.1",
+    "sha256": "7d04daa6a4f97caecf7f7deacc1d4fbfb308d0805af4bd87e708f8802f5e45f4"
+  },
+  {
+    "env": "proposition",
+    "source": "quartic-liouville-sources/manuscript/ordinary.tex",
+    "start": 76,
+    "end": 88,
+    "labels": [
+      "prop:affine-isotopy"
+    ],
+    "caption": "Isotopy for even affine Liouville products",
+    "refs": [
+      "eq:ratio-isotopy"
+    ],
+    "pdf": "quartic-liouville.pdf",
+    "page": 33,
+    "number": "Proposition 10.2",
+    "sha256": "60b92a23afe2f7e3344645d3ff965536ff0e8e24e19684884a0f8ff97528eade"
+  },
+  {
+    "env": "corollary",
+    "source": "quartic-liouville-sources/manuscript/ordinary.tex",
+    "start": 139,
+    "end": 154,
+    "labels": [
+      "cor:ordinary-progression"
+    ],
+    "caption": "Ordinary averages on each fixed progression",
+    "refs": [
+      "thm:main"
+    ],
+    "pdf": "quartic-liouville.pdf",
+    "page": 34,
+    "number": "Corollary 10.3",
+    "sha256": "73854bab688f3bd5487fa3195c7be313bd58fe12fb3ba54d9fca644adee00379"
+  },
+  {
+    "env": "theorem",
+    "source": "quartic-liouville-sources/manuscript/ordinary.tex",
+    "start": 179,
+    "end": 188,
+    "labels": [
+      "thm:all-prefixes"
+    ],
+    "caption": "",
+    "refs": [
+      "eq:def-C"
+    ],
+    "pdf": "quartic-liouville.pdf",
+    "page": 34,
+    "number": "Theorem 10.5",
+    "sha256": "f85c725f8a1b61f8d82a943f38bfcc3833b624ff71648b98a0a562564cc034b9"
+  },
+  {
+    "env": "proposition",
+    "source": "quartic-liouville-sources/manuscript/ordinary.tex",
+    "start": 245,
+    "end": 255,
+    "labels": [
+      "prop:ordinary-free-origin"
+    ],
+    "caption": "Four equally spaced signs on every prefix",
+    "refs": [],
+    "pdf": "quartic-liouville.pdf",
+    "page": 35,
+    "number": "Proposition 10.6",
+    "sha256": "af6362bfe3d51b60448768c0be6885341bdf63b6768304c95012bd1832294a3f"
+  },
+  {
+    "env": "theorem",
+    "source": "quartic-liouville-sources/manuscript/mobius.tex",
+    "start": 19,
+    "end": 38,
+    "labels": [
+      "thm:mobius-energy",
+      "eq:mobius-positive-energy",
+      "eq:mobius-signed-energy"
+    ],
+    "caption": "",
+    "refs": [
+      "eq:mobius-block-energy"
+    ],
+    "pdf": "quartic-liouville.pdf",
+    "page": 36,
+    "number": "Theorem 11.1",
+    "sha256": "7aab6c072eacf60b2fe5bab79b2f045931698e7ccb2dd8e25eaf72dcfa08db3e"
+  },
+  {
+    "env": "lemma",
+    "source": "quartic-liouville-sources/manuscript/fixed_side.tex",
+    "start": 9,
+    "end": 21,
+    "labels": [
+      "lem:fixed-side"
+    ],
+    "caption": "",
+    "refs": [],
+    "pdf": "quartic-liouville.pdf",
+    "page": 52,
+    "number": "Lemma C.1",
+    "sha256": "082673ed42cf84016b068550d8a23f1058ec3dbe974aa9a7aeb4a854553ab82e"
+  },
+  {
+    "env": "theorem",
+    "source": "quartic-liouville-sources/manuscript/aff3.tex",
+    "start": 51,
+    "end": 66,
+    "labels": [
+      "thm:aff3",
+      "eq:aff3-degree-two",
+      "eq:aff3-integral"
+    ],
+    "caption": "Three-copy affine classification",
+    "refs": [
+      "tab:aff3",
+      "eq:aff3-degree-two"
+    ],
+    "pdf": "quartic-liouville.pdf",
+    "page": 55,
+    "number": "Theorem D.1",
+    "sha256": "54fabfa2ef460429bc5ab81dad8cbbebe7812df2007964c6a396edb9b31b6d4c"
+  },
+  {
+    "env": "proposition",
+    "source": "quartic-liouville-sources/manuscript/cocycle_models.tex",
+    "start": 26,
+    "end": 40,
+    "labels": [
+      "prop:dyadic-character-mixture"
+    ],
+    "caption": "A centred residual after mixing",
+    "refs": [],
+    "pdf": "quartic-liouville.pdf",
+    "page": 57,
+    "number": "Proposition E.1",
+    "sha256": "a67213199d143d2204394e49746e009354b8e9955472a80a1c437f86559c1feb"
+  },
+  {
+    "env": "proposition",
+    "source": "quartic-liouville-sources/manuscript/cocycle_models.tex",
+    "start": 91,
+    "end": 106,
+    "labels": [
+      "prop:dyadic-finite-primes"
+    ],
+    "caption": "Comparison for a fixed set of primes",
+    "refs": [],
+    "pdf": "quartic-liouville.pdf",
+    "page": 58,
+    "number": "Proposition E.2",
+    "sha256": "051b4b3ce64b871b20e2d62cbb8da4d7959f211417ee29248990314276588ff0"
+  }
+]

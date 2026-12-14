@@ -1,0 +1,25 @@
+{
+  "id": 24443184,
+  "title": "An explicit bound below one half for a quartic Liouville correlation",
+  "author": "Pouly, Brice",
+  "doi": "10.5281/zenodo.24443184",
+  "conceptdoi": "10.5281/zenodo.24443183",
+  "publication_date": "2026-11-22",
+  "license": "cc-by-4.0",
+  "files": [
+    {
+      "filename": "quartic-liouville-sources.zip",
+      "url": "https://zenodo.org/api/records/24443184/files/quartic-liouville-sources.zip/content",
+      "size": 4385468,
+      "checksum": "md5:29f24c23c3113b6e5a0e354edb02f0c1",
+      "sha256": "dcedfc8cce6a2deffd57eeee35924228e78eab88ceae1b1305cbd89949af9f0b"
+    },
+    {
+      "filename": "quartic-liouville.pdf",
+      "url": "https://zenodo.org/api/records/24443184/files/quartic-liouville.pdf/content",
+      "size": 4804620,
+      "checksum": "md5:6bac64ae80098c5f1616fb77573cb471",
+      "sha256": "e91f6ceef6bd008ec5e4c2b3d9bc6379fb538ca8286b1852cfa848bb6a064b2c"
+    }
+  ]
+}
