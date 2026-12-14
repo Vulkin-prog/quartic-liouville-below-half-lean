@@ -36,3 +36,16 @@ configuration](comparator.json) with proofs in [Solution](Solution.lean) and
 The article remains under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 The software uses [Apache-2.0](LICENSE). See [NOTICE](NOTICE) and
 [formalization metadata](formalization.yaml) for attribution and AI assistance.
+
+## Independent replay of the original computational package
+
+All [21 stages, 74 commands and 40 byte comparisons](docs/replay.json) passed with the source certificate tree unchanged. This includes the main 3,072-cell calculation and the entropy profile. See [the audit notes](docs/findings.md#full-source-replay).
+
+Use a fresh extraction of the original source archive, with `SRC` pointing to the directory containing `reproduce_all.py`. Choose a new absolute directory `RUN` outside it. From the repository root run
+
+```sh
+PYTHONDONTWRITEBYTECODE=1 python3 -B "$SRC/reproduce_all.py" --level full --jobs 2 --run-dir "$RUN"
+python3 scripts/summarize_replay.py "$RUN/report.json"
+```
+
+The summary command reads the run logs and both sets of comparison files in place. Keep the run and the extraction in their original locations until it finishes.

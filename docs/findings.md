@@ -80,3 +80,9 @@ at each internal node. This would still leave the harmonic input separate.
 
 The article is unchanged. The project is a partial record under development.
 No submission, publication of a revised paper or external acceptance is implied.
+
+## Full source replay
+
+The [portable summary](replay.json) covers all 21 stages of the archived driver. All 74 child commands returned zero and all 40 output files matched their references exactly. The original driver recorded the certificate tree as unchanged. The extractor checked both sides of every file comparison again and checked all log digests. This includes the two 3,072-cell recursions and the scalar entropy check. These computations remain outside the Lean kernel.
+
+We ran the full suite twice. During the first run, importing a Python verifier from a separate diagnostic wrote a bytecode cache in the source tree. The final integrity guard correctly flagged this extra file after the numerical comparisons passed. We repeated the entire suite in a fresh extraction with bytecode output disabled. The report above comes from the clean run. All forty comparison digests coincide across runs. Two stdout logs varied, due respectively to job order and to a printed duration and directory. The summary normalizes just those two logs after checking the raw hashes. It never normalizes numerical comparison files.
