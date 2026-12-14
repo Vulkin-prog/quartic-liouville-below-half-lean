@@ -1,0 +1,62 @@
+{
+  "lean": "v4.37.0-rc2",
+  "mathlib": "0c200c9b54fe785fbaeea52be8f47c60245788bc",
+  "local_comparator": "lake comparator --paranoid --json",
+  "palomar_submission_scripts": "https://github.com/PalomarRegistry/PalomarSubmission/tree/e54accd4d2753bddebc7a485cad6f6ca73ec6df5/scripts",
+  "local_only": [
+    "load_formalization_metadata",
+    "load_comparator_config",
+    "manifest_packages",
+    "inspect_lean_sources"
+  ],
+  "method": "Fresh project build with cached pinned dependencies. Bubblewrap additionally masks /run with tmpfs before /run/user. No Palomar server or page-rendering claim.",
+  "source_checks": {
+    "schema_version": 1,
+    "module_required": true,
+    "maximum_lines": 10000,
+    "files_checked": 28
+  },
+  "packages_parsed": 9,
+  "statements": 59,
+  "public_declarations_audited": 268,
+  "counts": {
+    "abbrev": 3,
+    "theorem": 198,
+    "def": 67
+  },
+  "sha256": {
+    "Challenge.lean": "18d79a2875953bc6a895470b88e7429e7704d32cf6fbf62aeab5b81842a7f57e",
+    "QuarticBelowHalf/Abel.lean": "70c81509688f9e3eca97305a8ca2afe5212370bf7dd21b032232d8a315266c70",
+    "QuarticBelowHalf/Arms.lean": "bbf05fb4352853cae8095e11a15ba1f5c24974a3e67ee62e186cca66bf9553c3",
+    "QuarticBelowHalf/AverageData.lean": "71ae007ef1bea520bfed941883f141e95b7a3687642ffe65a150b351fa9d533d",
+    "QuarticBelowHalf/BasisData.lean": "8ff706d28302f2944b83816e0d1dab48a21e33891bba9217382531d0986a6919",
+    "QuarticBelowHalf/Blocks.lean": "3ff37f7c98e7b7d0f1f255490add7c4b3beb48765bc0aba0fb886bc753ab615d",
+    "QuarticBelowHalf/Coordinates.lean": "3d8b5c717ef2b1819e12edaeed0f02e6550a30fb66fbfa600c0fa0df4cfa1d1b",
+    "QuarticBelowHalf/Dyadic.lean": "a01a81cb2670f6c162c7f7e32e0a79158c50a5dad4619bc9701fa29e27cbf54a",
+    "QuarticBelowHalf/Exit.lean": "b95422ddbf70f3426b1620dd574506ba3eecc787c0c010595ff0b64b1ffb1f56",
+    "QuarticBelowHalf/Families.lean": "ce43f69767184e9ae3be0db46359becf855845184ad653c92dea2b4d0ef0e201",
+    "QuarticBelowHalf/Flow.lean": "cc1d434b7c6e5ea0654318016b6ba2e5ce65745f36b3b89f3c70403c6404e9e2",
+    "QuarticBelowHalf/Four.lean": "fc35329859ca322a071bdf37893780da750eabe35b2f616280310f82fc954458",
+    "QuarticBelowHalf/GapMoment.lean": "5c192178dedd4f78184429937869dc09cc2e50f19149cf6e257a1ee96c0f0176",
+    "QuarticBelowHalf/LongExit.lean": "bb58a5b580515ef59e377a76ae225120d453b1fc3af07a6bf6a3ddcf22a94ae0",
+    "QuarticBelowHalf/Mesh.lean": "2fcc9cbdc9b2139ef804983d5158bcb3ea0ed51f393d97d6e2ab275131dde6cf",
+    "QuarticBelowHalf/Modulate.lean": "f86f7e25af97ac4f7740c55de06a06d20c3024b8f636c3626670046cb09ab6c3",
+    "QuarticBelowHalf/Progressions.lean": "1d1c59ae46d4a431265fa2d51ecd6bad61088cb13bc132630722292ef72b572d",
+    "QuarticBelowHalf/Readings.lean": "a7d5bdf9d45cca4578960de58a847c6ec79c57e6e2a58a3fdc60c3c1390bcd0c",
+    "QuarticBelowHalf/RunLaw.lean": "137cdeddb1edccc94952df0a45c1656ca0666b2876e6d3330453c1905fd839af",
+    "QuarticBelowHalf/Sequential.lean": "98019b49582691372c8ade4d423ced08c9ba208abf4b744988779432286d6ee4",
+    "QuarticBelowHalf/Sixteen.lean": "aa25f7efb3cc6d7c76698501c6eb895b1f42071b2711184cf9e5dde238b6ce32",
+    "QuarticBelowHalf/Step.lean": "614611a31904e602128a0f0fc49dc534d81c0f0decc594e0dd7665de22d4fc7c",
+    "QuarticBelowHalf/Transfer.lean": "b750b13ed170ff81f1b420031e632ad700b11c25a51a3253591d338b7a47737b",
+    "QuarticBelowHalf/TwentySix.lean": "61fa0251cfaa63cd373ee7e4f86e3969ec5a6e88c9efbc095b58fd553bc1e398",
+    "QuarticBelowHalf/Walsh.lean": "46dd3fb15b151f4530aef5a491d6025028749a256f1b4db87047b00f50a09abd",
+    "QuarticBelowHalf/Weights.lean": "2ecb55ae8e06d19e83829b260e36c90fa208f33bf88378ad6604484d2256ff12",
+    "QuarticBelowHalf.lean": "addcaaf36d11a4f89be523d0aa8404e39dfc74255bfadba66146828f427a5f10",
+    "Solution.lean": "d1a2280db700a129db3223582e97061ea0ee5971c42a3bd7b6504a6dfbe66f44",
+    "comparator.json": "c67a394371a512c162878e7eddf32dc6f584e586046108c5011aab69ffae331d",
+    "formalization.yaml": "2aa904cf96fd96fed38350ca0ce4ab43bc0e9f016cf1d81530b01ee323a3727c",
+    "lake-manifest.json": "0ce4b7470cb415e4cdbac2c66332ca9503361da3cbef6dec9ffd4684ceff5489",
+    "lakefile.toml": "8f8047d72ad0951a348cef43fde06d4b07e886cf360a8557a0d022bd1f1f2a1d",
+    "lean-toolchain": "dd887f346b2068798cec33dc94cd7c82c7c461a4e01f57dcc353f35f8a565c24"
+  }
+}

@@ -1,0 +1,70 @@
+version: v0.4
+project:
+  name: Quartic Liouville correlations and short sign words
+  description: Dyadic laws, explicit four- and five-sign bounds, six-letter tests, progression comparisons
+    and a normed-space theorem transferring harmonic bounds to ordinary scales.
+  authors:
+  - name: Brice Pouly
+    github: Vulkin-prog
+    orcid: 0009-0008-8491-2467
+  responsible_maintainers:
+  - name: Brice Pouly
+    github: Vulkin-prog
+    orcid: 0009-0008-8491-2467
+  license: Apache-2.0
+classification:
+  arxiv:
+  - math.NT
+  - math.DS
+sources:
+- title: An explicit bound below one half for a quartic Liouville correlation
+  authors:
+  - name: Brice Pouly
+    github: Vulkin-prog
+    orcid: 0009-0008-8491-2467
+  id: https://doi.org/10.5281/zenodo.24443184
+  type: paper
+  relationship: formalizes
+  location: Corollary 1.2, Section 2, Sections 6–8, Lemma 10.1 and Proposition 10.6.
+  note: Partial coverage with strengthened constants. Arithmetic inputs and the mask table are explicit
+    premises.
+  license: CC-BY-4.0
+automation:
+  methods:
+  - method: agent
+    framework: Codex
+    models:
+    - OpenAI GPT-6
+    tool_setup: Lean v4.37.0-rc2 with Mathlib at 0c200c9b54fe785fbaeea52be8f47c60245788bc. Source comparison,
+      proof construction and local replay.
+    prompting_notes: Separate finite law results, conditional applications, infinite limiting arguments
+      and external computational witnesses.
+  notes: The formalization was developed with AI assistance at the author’s request. Author and maintainer
+    metadata identify the project owner. No personal verification of every proof by the author is claimed.
+review:
+  status: agent-reviewed
+  notes: The finite run proof uses 26 sites, extended to 416 by block means. A second integer checker
+    replays the weighted tests in Python. A separate normed-space argument establishes the transfer from
+    a sequence of harmonic windows.
+status:
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+  - propext
+  - Quot.sound
+  - Classical.choice
+  scope: The proof development and Solution. Deliberate statement holes occur only in Challenge and are
+    all named in comparator.json.
+fidelity:
+  divergences:
+  - The main arithmetic quartic bound remains external, as do the affine two-point, structure and ergodic
+    inputs. The results over finite laws expose the required moments and stationarity directly.
+  - The 44-word implication assumes tests6. The explicit test generator and its separate checker are
+    outside Lean. The default reflection argument in the proof is abstracted to an involution. No verification
+    by the kernel of the 110880 table entries is claimed.
+  - The comparison at step five assumes the six dual inequalities and the cross-step bounds in stepInputs.
+    The thresholds are retained as exact rationals.
+  - The transfer theorem allows real normed vector spaces. It uses only integer harmonic windows and
+    rational fractions of the endpoint. Arithmetic isotopy is an input in applications.
+  - The geometric certificate, entropy, further arithmetic applications and appendices are outside this
+    comparison.

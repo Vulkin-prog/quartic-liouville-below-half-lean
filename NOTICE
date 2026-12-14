@@ -1,0 +1,14 @@
+An explicit bound below one half for a quartic Liouville correlation
+Brice Pouly
+
+The mathematical source is https://doi.org/10.5281/zenodo.24443184
+by Brice Pouly, under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
+Statements have been translated to Lean. The original article is unchanged.
+
+The software in this repository is distributed under Apache-2.0.
+
+docs/tests.json.gz supplies prices and mask choices calculated using the
+author's published b42 score data for this article. The score files themselves
+are external inputs. Attribution and reproduction details are in
+docs/six-letters.md. The mathematical note and the supplementary price
+table may be reused under CC BY 4.0 with attribution to Brice Pouly.

@@ -1,0 +1,2356 @@
+{
+  "QuarticBelowHalf.Edge": {
+    "axioms": [],
+    "file": "QuarticBelowHalf/BasisData.lean",
+    "kind": "abbrev"
+  },
+  "QuarticBelowHalf.Five": {
+    "axioms": [],
+    "file": "QuarticBelowHalf/BasisData.lean",
+    "kind": "abbrev"
+  },
+  "QuarticBelowHalf.Node": {
+    "axioms": [],
+    "file": "QuarticBelowHalf/BasisData.lean",
+    "kind": "abbrev"
+  },
+  "QuarticBelowHalf.Results.all_endpoints": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "QuarticBelowHalf.Results.ap_interval": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "QuarticBelowHalf.Results.ap_ordinary": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "QuarticBelowHalf.Results.cancel_four": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "QuarticBelowHalf.Results.cell_budget": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "QuarticBelowHalf.Results.cell_mass": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "QuarticBelowHalf.Results.charge_readings": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "QuarticBelowHalf.Results.class_defect": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "QuarticBelowHalf.Results.decode_bijective": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "QuarticBelowHalf.Results.dyadic_product": {
+    "axioms": [
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "QuarticBelowHalf.Results.endpoints": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "QuarticBelowHalf.Results.exact_count": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "QuarticBelowHalf.Results.exceptional_test": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "QuarticBelowHalf.Results.exit_gain": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "QuarticBelowHalf.Results.family_mass": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "QuarticBelowHalf.Results.fill_mask": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "QuarticBelowHalf.Results.finite_exit": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "QuarticBelowHalf.Results.five_walsh": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "QuarticBelowHalf.Results.forced_edge": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "QuarticBelowHalf.Results.forty_four": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "QuarticBelowHalf.Results.four_floor": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "QuarticBelowHalf.Results.four_mass": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "QuarticBelowHalf.Results.from_mesh": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "QuarticBelowHalf.Results.gain6": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "QuarticBelowHalf.Results.gap_bound": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "QuarticBelowHalf.Results.half": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "QuarticBelowHalf.Results.improvement": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "QuarticBelowHalf.Results.integrate_dual": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "QuarticBelowHalf.Results.integrate_score": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "QuarticBelowHalf.Results.interval_square": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "QuarticBelowHalf.Results.isotopy_transfer": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "QuarticBelowHalf.Results.level_eval": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "QuarticBelowHalf.Results.long_exit": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "QuarticBelowHalf.Results.majority": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "QuarticBelowHalf.Results.majority_mean": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "QuarticBelowHalf.Results.mesh_point": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "QuarticBelowHalf.Results.mesh_transfer": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "QuarticBelowHalf.Results.ordinary_bound": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "QuarticBelowHalf.Results.pos_levels": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "QuarticBelowHalf.Results.potential_cancel": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "QuarticBelowHalf.Results.published_five": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "QuarticBelowHalf.Results.ratio_mesh": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "QuarticBelowHalf.Results.round_step": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "QuarticBelowHalf.Results.run_exit": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "QuarticBelowHalf.Results.sharpened_six": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "QuarticBelowHalf.Results.sign_floor": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "QuarticBelowHalf.Results.six_numbers": {
+    "axioms": [
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "QuarticBelowHalf.Results.sixteen": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "QuarticBelowHalf.Results.specified": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "QuarticBelowHalf.Results.split_excess": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "QuarticBelowHalf.Results.step_bound": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "QuarticBelowHalf.Results.step_first": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "QuarticBelowHalf.Results.step_second": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "QuarticBelowHalf.Results.twenty_eight": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "QuarticBelowHalf.Results.twenty_six": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "QuarticBelowHalf.Results.uniform_mesh": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "QuarticBelowHalf.Results.vector_abel": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "QuarticBelowHalf.Results.window_tail": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "QuarticBelowHalf.Results.word_square": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "QuarticBelowHalf.abs_signs": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "QuarticBelowHalf/Arms.lean",
+    "kind": "theorem"
+  },
+  "QuarticBelowHalf.all_endpoints": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "QuarticBelowHalf/Dyadic.lean",
+    "kind": "theorem"
+  },
+  "QuarticBelowHalf.ap_interval": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "QuarticBelowHalf/Progressions.lean",
+    "kind": "theorem"
+  },
+  "QuarticBelowHalf.ap_ordinary": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "QuarticBelowHalf/Progressions.lean",
+    "kind": "theorem"
+  },
+  "QuarticBelowHalf.arm": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "QuarticBelowHalf/BasisData.lean",
+    "kind": "def"
+  },
+  "QuarticBelowHalf.arm_diag": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "QuarticBelowHalf/Exit.lean",
+    "kind": "theorem"
+  },
+  "QuarticBelowHalf.arm_lower": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "QuarticBelowHalf/Arms.lean",
+    "kind": "theorem"
+  },
+  "QuarticBelowHalf.arm_pair": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "QuarticBelowHalf/Exit.lean",
+    "kind": "theorem"
+  },
+  "QuarticBelowHalf.arms_lower": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "QuarticBelowHalf/Arms.lean",
+    "kind": "theorem"
+  },
+  "QuarticBelowHalf.av": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "QuarticBelowHalf/BasisData.lean",
+    "kind": "def"
+  },
+  "QuarticBelowHalf.av_add": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "QuarticBelowHalf/RunLaw.lean",
+    "kind": "theorem"
+  },
+  "QuarticBelowHalf.av_const": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "QuarticBelowHalf/RunLaw.lean",
+    "kind": "theorem"
+  },
+  "QuarticBelowHalf.av_mono": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "QuarticBelowHalf/RunLaw.lean",
+    "kind": "theorem"
+  },
+  "QuarticBelowHalf.av_mul": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "QuarticBelowHalf/RunLaw.lean",
+    "kind": "theorem"
+  },
+  "QuarticBelowHalf.av_sub": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "QuarticBelowHalf/RunLaw.lean",
+    "kind": "theorem"
+  },
+  "QuarticBelowHalf.av_sum": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "QuarticBelowHalf/RunLaw.lean",
+    "kind": "theorem"
+  },
+  "QuarticBelowHalf.bad": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "QuarticBelowHalf/BasisData.lean",
+    "kind": "def"
+  },
+  "QuarticBelowHalf.balanced6": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "QuarticBelowHalf/BasisData.lean",
+    "kind": "def"
+  },
+  "QuarticBelowHalf.batch": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "QuarticBelowHalf/BasisData.lean",
+    "kind": "def"
+  },
+  "QuarticBelowHalf.batchCost": {
+    "axioms": [],
+    "file": "QuarticBelowHalf/BasisData.lean",
+    "kind": "def"
+  },
+  "QuarticBelowHalf.batch_budget": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "QuarticBelowHalf/LongExit.lean",
+    "kind": "theorem"
+  },
+  "QuarticBelowHalf.batch_mean": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "QuarticBelowHalf/Blocks.lean",
+    "kind": "theorem"
+  },
+  "QuarticBelowHalf.batch_pairs": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "QuarticBelowHalf/Blocks.lean",
+    "kind": "theorem"
+  },
+  "QuarticBelowHalf.batch_score": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "QuarticBelowHalf/Blocks.lean",
+    "kind": "theorem"
+  },
+  "QuarticBelowHalf.batch_unit": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "QuarticBelowHalf/Blocks.lean",
+    "kind": "theorem"
+  },
+  "QuarticBelowHalf.blockScore": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "QuarticBelowHalf/BasisData.lean",
+    "kind": "def"
+  },
+  "QuarticBelowHalf.cancel_four": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "QuarticBelowHalf/Progressions.lean",
+    "kind": "theorem"
+  },
+  "QuarticBelowHalf.cell": {
+    "axioms": [
+      "Classical.choice",
+      "propext"
+    ],
+    "file": "QuarticBelowHalf/BasisData.lean",
+    "kind": "def"
+  },
+  "QuarticBelowHalf.cell_budget": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "QuarticBelowHalf/Weights.lean",
+    "kind": "theorem"
+  },
+  "QuarticBelowHalf.cell_cost": {
+    "axioms": [
+      "Classical.choice",
+      "propext"
+    ],
+    "file": "QuarticBelowHalf/Weights.lean",
+    "kind": "theorem"
+  },
+  "QuarticBelowHalf.cell_exact": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "QuarticBelowHalf/Weights.lean",
+    "kind": "theorem"
+  },
+  "QuarticBelowHalf.cell_mass": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "QuarticBelowHalf/Weights.lean",
+    "kind": "theorem"
+  },
+  "QuarticBelowHalf.cell_sum": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "QuarticBelowHalf/Weights.lean",
+    "kind": "theorem"
+  },
+  "QuarticBelowHalf.charge_readings": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "QuarticBelowHalf/Readings.lean",
+    "kind": "theorem"
+  },
+  "QuarticBelowHalf.class_defect": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "QuarticBelowHalf/Dyadic.lean",
+    "kind": "theorem"
+  },
+  "QuarticBelowHalf.convex_nat": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "QuarticBelowHalf/Weights.lean",
+    "kind": "theorem"
+  },
+  "QuarticBelowHalf.cost": {
+    "axioms": [],
+    "file": "QuarticBelowHalf/BasisData.lean",
+    "kind": "def"
+  },
+  "QuarticBelowHalf.cutoff": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "QuarticBelowHalf/BasisData.lean",
+    "kind": "def"
+  },
+  "QuarticBelowHalf.cyl": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "QuarticBelowHalf/BasisData.lean",
+    "kind": "def"
+  },
+  "QuarticBelowHalf.cyl4": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "QuarticBelowHalf/BasisData.lean",
+    "kind": "def"
+  },
+  "QuarticBelowHalf.cylinder_product": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "QuarticBelowHalf/Walsh.lean",
+    "kind": "theorem"
+  },
+  "QuarticBelowHalf.debit": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "QuarticBelowHalf/BasisData.lean",
+    "kind": "def"
+  },
+  "QuarticBelowHalf.decode": {
+    "axioms": [],
+    "file": "QuarticBelowHalf/BasisData.lean",
+    "kind": "def"
+  },
+  "QuarticBelowHalf.decode_bijective": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "QuarticBelowHalf/Coordinates.lean",
+    "kind": "theorem"
+  },
+  "QuarticBelowHalf.decode_end": {
+    "axioms": [],
+    "file": "QuarticBelowHalf/Coordinates.lean",
+    "kind": "theorem"
+  },
+  "QuarticBelowHalf.dst6": {
+    "axioms": [
+      "propext"
+    ],
+    "file": "QuarticBelowHalf/BasisData.lean",
+    "kind": "def"
+  },
+  "QuarticBelowHalf.dyadic_product": {
+    "axioms": [
+      "propext"
+    ],
+    "file": "QuarticBelowHalf/Dyadic.lean",
+    "kind": "theorem"
+  },
+  "QuarticBelowHalf.edge_zero": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "QuarticBelowHalf/Weights.lean",
+    "kind": "theorem"
+  },
+  "QuarticBelowHalf.endpoints": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "QuarticBelowHalf/Dyadic.lean",
+    "kind": "theorem"
+  },
+  "QuarticBelowHalf.equalPairs": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "QuarticBelowHalf/BasisData.lean",
+    "kind": "def"
+  },
+  "QuarticBelowHalf.equal_unfold": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "QuarticBelowHalf/TwentySix.lean",
+    "kind": "theorem"
+  },
+  "QuarticBelowHalf.exact_count": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "QuarticBelowHalf/TwentySix.lean",
+    "kind": "theorem"
+  },
+  "QuarticBelowHalf.exceptional_test": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "QuarticBelowHalf/LongExit.lean",
+    "kind": "theorem"
+  },
+  "QuarticBelowHalf.exitFloor": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "QuarticBelowHalf/BasisData.lean",
+    "kind": "def"
+  },
+  "QuarticBelowHalf.exit_constraint": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "QuarticBelowHalf/Coordinates.lean",
+    "kind": "theorem"
+  },
+  "QuarticBelowHalf.exit_gain": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "QuarticBelowHalf/Exit.lean",
+    "kind": "theorem"
+  },
+  "QuarticBelowHalf.extent": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "QuarticBelowHalf/Arms.lean",
+    "kind": "theorem"
+  },
+  "QuarticBelowHalf.family": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "QuarticBelowHalf/BasisData.lean",
+    "kind": "def"
+  },
+  "QuarticBelowHalf.familyMass": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "QuarticBelowHalf/BasisData.lean",
+    "kind": "def"
+  },
+  "QuarticBelowHalf.family_mass": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "QuarticBelowHalf/Families.lean",
+    "kind": "theorem"
+  },
+  "QuarticBelowHalf.feasible": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "QuarticBelowHalf/BasisData.lean",
+    "kind": "def"
+  },
+  "QuarticBelowHalf.fill_mask": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "QuarticBelowHalf/Flow.lean",
+    "kind": "theorem"
+  },
+  "QuarticBelowHalf.finite_exit": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "QuarticBelowHalf/Exit.lean",
+    "kind": "theorem"
+  },
+  "QuarticBelowHalf.fiveRunData": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "QuarticBelowHalf/BasisData.lean",
+    "kind": "def"
+  },
+  "QuarticBelowHalf.five_lower": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "QuarticBelowHalf/LongExit.lean",
+    "kind": "theorem"
+  },
+  "QuarticBelowHalf.five_pairs": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "QuarticBelowHalf/TwentySix.lean",
+    "kind": "theorem"
+  },
+  "QuarticBelowHalf.five_walsh": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "QuarticBelowHalf/Walsh.lean",
+    "kind": "theorem"
+  },
+  "QuarticBelowHalf.flip_sign": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "QuarticBelowHalf/Walsh.lean",
+    "kind": "theorem"
+  },
+  "QuarticBelowHalf.forced_edge": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "QuarticBelowHalf/Flow.lean",
+    "kind": "theorem"
+  },
+  "QuarticBelowHalf.forty_four": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "QuarticBelowHalf/Flow.lean",
+    "kind": "theorem"
+  },
+  "QuarticBelowHalf.fourAP": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "QuarticBelowHalf/AverageData.lean",
+    "kind": "def"
+  },
+  "QuarticBelowHalf.four_expand": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "QuarticBelowHalf/Four.lean",
+    "kind": "theorem"
+  },
+  "QuarticBelowHalf.four_floor": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "QuarticBelowHalf/Four.lean",
+    "kind": "theorem"
+  },
+  "QuarticBelowHalf.four_hits": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "QuarticBelowHalf/TwentySix.lean",
+    "kind": "theorem"
+  },
+  "QuarticBelowHalf.four_mass": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "QuarticBelowHalf/Four.lean",
+    "kind": "theorem"
+  },
+  "QuarticBelowHalf.four_sign": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "QuarticBelowHalf/Progressions.lean",
+    "kind": "theorem"
+  },
+  "QuarticBelowHalf.from_mesh": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "QuarticBelowHalf/Transfer.lean",
+    "kind": "theorem"
+  },
+  "QuarticBelowHalf.gain6": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "QuarticBelowHalf/LongExit.lean",
+    "kind": "theorem"
+  },
+  "QuarticBelowHalf.gap": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "QuarticBelowHalf/BasisData.lean",
+    "kind": "def"
+  },
+  "QuarticBelowHalf.gap_bound": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "QuarticBelowHalf/GapMoment.lean",
+    "kind": "theorem"
+  },
+  "QuarticBelowHalf.gap_range": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "QuarticBelowHalf/GapMoment.lean",
+    "kind": "theorem"
+  },
+  "QuarticBelowHalf.gap_sign": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "QuarticBelowHalf/GapMoment.lean",
+    "kind": "theorem"
+  },
+  "QuarticBelowHalf.gap_triple": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "QuarticBelowHalf/GapMoment.lean",
+    "kind": "theorem"
+  },
+  "QuarticBelowHalf.half": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "QuarticBelowHalf/Coordinates.lean",
+    "kind": "theorem"
+  },
+  "QuarticBelowHalf.hit": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "QuarticBelowHalf/BasisData.lean",
+    "kind": "def"
+  },
+  "QuarticBelowHalf.hw": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "QuarticBelowHalf/AverageData.lean",
+    "kind": "def"
+  },
+  "QuarticBelowHalf.hw_anti": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "QuarticBelowHalf/Abel.lean",
+    "kind": "theorem"
+  },
+  "QuarticBelowHalf.hw_pos": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "QuarticBelowHalf/Abel.lean",
+    "kind": "theorem"
+  },
+  "QuarticBelowHalf.improvement": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "QuarticBelowHalf/Sixteen.lean",
+    "kind": "theorem"
+  },
+  "QuarticBelowHalf.integrate_dual": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "QuarticBelowHalf/Step.lean",
+    "kind": "theorem"
+  },
+  "QuarticBelowHalf.integrate_score": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "QuarticBelowHalf/Readings.lean",
+    "kind": "theorem"
+  },
+  "QuarticBelowHalf.interval_square": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "QuarticBelowHalf/Arms.lean",
+    "kind": "theorem"
+  },
+  "QuarticBelowHalf.isotopy_transfer": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "QuarticBelowHalf/Transfer.lean",
+    "kind": "theorem"
+  },
+  "QuarticBelowHalf.joined": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "QuarticBelowHalf/BasisData.lean",
+    "kind": "def"
+  },
+  "QuarticBelowHalf.joined_mass": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "QuarticBelowHalf/Exit.lean",
+    "kind": "theorem"
+  },
+  "QuarticBelowHalf.law": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "QuarticBelowHalf/BasisData.lean",
+    "kind": "def"
+  },
+  "QuarticBelowHalf.leftArm": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "QuarticBelowHalf/BasisData.lean",
+    "kind": "def"
+  },
+  "QuarticBelowHalf.level": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "QuarticBelowHalf/BasisData.lean",
+    "kind": "def"
+  },
+  "QuarticBelowHalf.level_eval": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "QuarticBelowHalf/Coordinates.lean",
+    "kind": "theorem"
+  },
+  "QuarticBelowHalf.logWindows": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "QuarticBelowHalf/AverageData.lean",
+    "kind": "def"
+  },
+  "QuarticBelowHalf.long_exit": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "QuarticBelowHalf/LongExit.lean",
+    "kind": "theorem"
+  },
+  "QuarticBelowHalf.lower_level": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "QuarticBelowHalf/Sixteen.lean",
+    "kind": "theorem"
+  },
+  "QuarticBelowHalf.majority": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "QuarticBelowHalf/Dyadic.lean",
+    "kind": "theorem"
+  },
+  "QuarticBelowHalf.majority_mean": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "QuarticBelowHalf/Dyadic.lean",
+    "kind": "theorem"
+  },
+  "QuarticBelowHalf.mask6": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "QuarticBelowHalf/BasisData.lean",
+    "kind": "def"
+  },
+  "QuarticBelowHalf.mass": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "QuarticBelowHalf/BasisData.lean",
+    "kind": "def"
+  },
+  "QuarticBelowHalf.mass_pos": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "QuarticBelowHalf/GapMoment.lean",
+    "kind": "theorem"
+  },
+  "QuarticBelowHalf.meshV": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "QuarticBelowHalf/AverageData.lean",
+    "kind": "def"
+  },
+  "QuarticBelowHalf.mesh_point": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "QuarticBelowHalf/Mesh.lean",
+    "kind": "theorem"
+  },
+  "QuarticBelowHalf.mesh_transfer": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "QuarticBelowHalf/Transfer.lean",
+    "kind": "theorem"
+  },
+  "QuarticBelowHalf.mod_data": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "QuarticBelowHalf/Modulate.lean",
+    "kind": "theorem"
+  },
+  "QuarticBelowHalf.mod_five": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "QuarticBelowHalf/Modulate.lean",
+    "kind": "theorem"
+  },
+  "QuarticBelowHalf.mod_four": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "QuarticBelowHalf/Modulate.lean",
+    "kind": "theorem"
+  },
+  "QuarticBelowHalf.mod_match": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "QuarticBelowHalf/Modulate.lean",
+    "kind": "theorem"
+  },
+  "QuarticBelowHalf.mod_orth": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "QuarticBelowHalf/Modulate.lean",
+    "kind": "theorem"
+  },
+  "QuarticBelowHalf.mod_signs": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "QuarticBelowHalf/Modulate.lean",
+    "kind": "theorem"
+  },
+  "QuarticBelowHalf.modulate": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "QuarticBelowHalf/BasisData.lean",
+    "kind": "def"
+  },
+  "QuarticBelowHalf.numerator": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "QuarticBelowHalf/BasisData.lean",
+    "kind": "def"
+  },
+  "QuarticBelowHalf.one_hit": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "QuarticBelowHalf/TwentySix.lean",
+    "kind": "theorem"
+  },
+  "QuarticBelowHalf.one_reading": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "QuarticBelowHalf/Readings.lean",
+    "kind": "theorem"
+  },
+  "QuarticBelowHalf.opposite_unfold": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "QuarticBelowHalf/TwentySix.lean",
+    "kind": "theorem"
+  },
+  "QuarticBelowHalf.ordinary": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "QuarticBelowHalf/AverageData.lean",
+    "kind": "def"
+  },
+  "QuarticBelowHalf.ordinary_bound": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "QuarticBelowHalf/Sequential.lean",
+    "kind": "theorem"
+  },
+  "QuarticBelowHalf.ordinary_unit": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "QuarticBelowHalf/Mesh.lean",
+    "kind": "theorem"
+  },
+  "QuarticBelowHalf.orthogonal26": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "QuarticBelowHalf/BasisData.lean",
+    "kind": "def"
+  },
+  "QuarticBelowHalf.orthogonal416": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "QuarticBelowHalf/BasisData.lean",
+    "kind": "def"
+  },
+  "QuarticBelowHalf.padded_sum": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "QuarticBelowHalf/Arms.lean",
+    "kind": "theorem"
+  },
+  "QuarticBelowHalf.paired_cylinder": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "QuarticBelowHalf/Walsh.lean",
+    "kind": "theorem"
+  },
+  "QuarticBelowHalf.point_factor": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "QuarticBelowHalf/Walsh.lean",
+    "kind": "theorem"
+  },
+  "QuarticBelowHalf.pos_levels": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "QuarticBelowHalf/Coordinates.lean",
+    "kind": "theorem"
+  },
+  "QuarticBelowHalf.potential": {
+    "axioms": [
+      "Classical.choice",
+      "propext"
+    ],
+    "file": "QuarticBelowHalf/BasisData.lean",
+    "kind": "def"
+  },
+  "QuarticBelowHalf.potential_cancel": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "QuarticBelowHalf/Flow.lean",
+    "kind": "theorem"
+  },
+  "QuarticBelowHalf.prefixV": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "QuarticBelowHalf/AverageData.lean",
+    "kind": "def"
+  },
+  "QuarticBelowHalf.prob5": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "QuarticBelowHalf/BasisData.lean",
+    "kind": "def"
+  },
+  "QuarticBelowHalf.proper4": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "QuarticBelowHalf/BasisData.lean",
+    "kind": "def"
+  },
+  "QuarticBelowHalf.published_five": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "QuarticBelowHalf/TwentySix.lean",
+    "kind": "theorem"
+  },
+  "QuarticBelowHalf.quarticQ": {
+    "axioms": [],
+    "file": "QuarticBelowHalf/BasisData.lean",
+    "kind": "def"
+  },
+  "QuarticBelowHalf.quartics": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "QuarticBelowHalf/BasisData.lean",
+    "kind": "def"
+  },
+  "QuarticBelowHalf.range_abs": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "QuarticBelowHalf/Progressions.lean",
+    "kind": "theorem"
+  },
+  "QuarticBelowHalf.ratioV": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "QuarticBelowHalf/AverageData.lean",
+    "kind": "def"
+  },
+  "QuarticBelowHalf.ratio_mesh": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "QuarticBelowHalf/Transfer.lean",
+    "kind": "theorem"
+  },
+  "QuarticBelowHalf.remainderV": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "QuarticBelowHalf/AverageData.lean",
+    "kind": "def"
+  },
+  "QuarticBelowHalf.remainder_eq": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "QuarticBelowHalf/Mesh.lean",
+    "kind": "theorem"
+  },
+  "QuarticBelowHalf.remainder_step": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "QuarticBelowHalf/Mesh.lean",
+    "kind": "theorem"
+  },
+  "QuarticBelowHalf.rightArm": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "QuarticBelowHalf/BasisData.lean",
+    "kind": "def"
+  },
+  "QuarticBelowHalf.round_step": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "QuarticBelowHalf/Step.lean",
+    "kind": "theorem"
+  },
+  "QuarticBelowHalf.row": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "QuarticBelowHalf/BasisData.lean",
+    "kind": "def"
+  },
+  "QuarticBelowHalf.runData": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "QuarticBelowHalf/BasisData.lean",
+    "kind": "def"
+  },
+  "QuarticBelowHalf.runScore": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "QuarticBelowHalf/BasisData.lean",
+    "kind": "def"
+  },
+  "QuarticBelowHalf.run_exit": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "QuarticBelowHalf/Sixteen.lean",
+    "kind": "theorem"
+  },
+  "QuarticBelowHalf.run_five": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "QuarticBelowHalf/Modulate.lean",
+    "kind": "theorem"
+  },
+  "QuarticBelowHalf.run_four": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "QuarticBelowHalf/Modulate.lean",
+    "kind": "theorem"
+  },
+  "QuarticBelowHalf.sameFive": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "QuarticBelowHalf/BasisData.lean",
+    "kind": "def"
+  },
+  "QuarticBelowHalf.same_cyl": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "QuarticBelowHalf/Modulate.lean",
+    "kind": "theorem"
+  },
+  "QuarticBelowHalf.saturated": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "QuarticBelowHalf/BasisData.lean",
+    "kind": "def"
+  },
+  "QuarticBelowHalf.saturated_mass": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "QuarticBelowHalf/LongExit.lean",
+    "kind": "theorem"
+  },
+  "QuarticBelowHalf.saturated_mean": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "QuarticBelowHalf/LongExit.lean",
+    "kind": "theorem"
+  },
+  "QuarticBelowHalf.score_mean": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "QuarticBelowHalf/Exit.lean",
+    "kind": "theorem"
+  },
+  "QuarticBelowHalf.sharpened_six": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "QuarticBelowHalf/Readings.lean",
+    "kind": "theorem"
+  },
+  "QuarticBelowHalf.sign_floor": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "QuarticBelowHalf/Four.lean",
+    "kind": "theorem"
+  },
+  "QuarticBelowHalf.signs": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "QuarticBelowHalf/BasisData.lean",
+    "kind": "def"
+  },
+  "QuarticBelowHalf.six_numbers": {
+    "axioms": [
+      "propext"
+    ],
+    "file": "QuarticBelowHalf/Flow.lean",
+    "kind": "theorem"
+  },
+  "QuarticBelowHalf.six_pairs": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "QuarticBelowHalf/Families.lean",
+    "kind": "theorem"
+  },
+  "QuarticBelowHalf.sixteen": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "QuarticBelowHalf/Sixteen.lean",
+    "kind": "theorem"
+  },
+  "QuarticBelowHalf.specified": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "QuarticBelowHalf/Sixteen.lean",
+    "kind": "theorem"
+  },
+  "QuarticBelowHalf.spin": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "QuarticBelowHalf/BasisData.lean",
+    "kind": "def"
+  },
+  "QuarticBelowHalf.spin_value": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "QuarticBelowHalf/Coordinates.lean",
+    "kind": "theorem"
+  },
+  "QuarticBelowHalf.split_excess": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "QuarticBelowHalf/Readings.lean",
+    "kind": "theorem"
+  },
+  "QuarticBelowHalf.sq_sign": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "QuarticBelowHalf/Modulate.lean",
+    "kind": "theorem"
+  },
+  "QuarticBelowHalf.square_mean": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "QuarticBelowHalf/Exit.lean",
+    "kind": "theorem"
+  },
+  "QuarticBelowHalf.src6": {
+    "axioms": [
+      "propext"
+    ],
+    "file": "QuarticBelowHalf/BasisData.lean",
+    "kind": "def"
+  },
+  "QuarticBelowHalf.stay": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "QuarticBelowHalf/BasisData.lean",
+    "kind": "def"
+  },
+  "QuarticBelowHalf.stay_anti": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "QuarticBelowHalf/RunLaw.lean",
+    "kind": "theorem"
+  },
+  "QuarticBelowHalf.stay_batch": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "QuarticBelowHalf/Blocks.lean",
+    "kind": "theorem"
+  },
+  "QuarticBelowHalf.stay_joined": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "QuarticBelowHalf/RunLaw.lean",
+    "kind": "theorem"
+  },
+  "QuarticBelowHalf.stay_lower": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "QuarticBelowHalf/RunLaw.lean",
+    "kind": "theorem"
+  },
+  "QuarticBelowHalf.stay_next": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "QuarticBelowHalf/LongExit.lean",
+    "kind": "theorem"
+  },
+  "QuarticBelowHalf.stay_step": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "QuarticBelowHalf/RunLaw.lean",
+    "kind": "theorem"
+  },
+  "QuarticBelowHalf.stepInputs": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "QuarticBelowHalf/BasisData.lean",
+    "kind": "def"
+  },
+  "QuarticBelowHalf.step_bound": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "QuarticBelowHalf/Step.lean",
+    "kind": "theorem"
+  },
+  "QuarticBelowHalf.step_first": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "QuarticBelowHalf/Step.lean",
+    "kind": "theorem"
+  },
+  "QuarticBelowHalf.step_second": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "QuarticBelowHalf/Step.lean",
+    "kind": "theorem"
+  },
+  "QuarticBelowHalf.supply": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "QuarticBelowHalf/BasisData.lean",
+    "kind": "def"
+  },
+  "QuarticBelowHalf.symmetricFive": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "QuarticBelowHalf/BasisData.lean",
+    "kind": "def"
+  },
+  "QuarticBelowHalf.target6": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "QuarticBelowHalf/BasisData.lean",
+    "kind": "def"
+  },
+  "QuarticBelowHalf.tests6": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "QuarticBelowHalf/BasisData.lean",
+    "kind": "def"
+  },
+  "QuarticBelowHalf.three_hits": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "QuarticBelowHalf/TwentySix.lean",
+    "kind": "theorem"
+  },
+  "QuarticBelowHalf.tot": {
+    "axioms": [],
+    "file": "QuarticBelowHalf/BasisData.lean",
+    "kind": "def"
+  },
+  "QuarticBelowHalf.tot_eq": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "QuarticBelowHalf/Weights.lean",
+    "kind": "theorem"
+  },
+  "QuarticBelowHalf.tot_mono": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "QuarticBelowHalf/Weights.lean",
+    "kind": "theorem"
+  },
+  "QuarticBelowHalf.tot_step": {
+    "axioms": [],
+    "file": "QuarticBelowHalf/Weights.lean",
+    "kind": "theorem"
+  },
+  "QuarticBelowHalf.tripleLaw": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "QuarticBelowHalf/BasisData.lean",
+    "kind": "def"
+  },
+  "QuarticBelowHalf.twenty_eight": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "QuarticBelowHalf/Families.lean",
+    "kind": "theorem"
+  },
+  "QuarticBelowHalf.twenty_six": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "QuarticBelowHalf/TwentySix.lean",
+    "kind": "theorem"
+  },
+  "QuarticBelowHalf.two_hits": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "QuarticBelowHalf/Families.lean",
+    "kind": "theorem"
+  },
+  "QuarticBelowHalf.uniform_mesh": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "QuarticBelowHalf/Mesh.lean",
+    "kind": "theorem"
+  },
+  "QuarticBelowHalf.vector_abel": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "QuarticBelowHalf/Abel.lean",
+    "kind": "theorem"
+  },
+  "QuarticBelowHalf.volumeH": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "QuarticBelowHalf/AverageData.lean",
+    "kind": "def"
+  },
+  "QuarticBelowHalf.volume_lower": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "QuarticBelowHalf/Abel.lean",
+    "kind": "theorem"
+  },
+  "QuarticBelowHalf.weight_cost": {
+    "axioms": [
+      "Classical.choice",
+      "propext"
+    ],
+    "file": "QuarticBelowHalf/Weights.lean",
+    "kind": "theorem"
+  },
+  "QuarticBelowHalf.weight_mass": {
+    "axioms": [
+      "Classical.choice",
+      "propext"
+    ],
+    "file": "QuarticBelowHalf/Weights.lean",
+    "kind": "theorem"
+  },
+  "QuarticBelowHalf.weightedV": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "QuarticBelowHalf/AverageData.lean",
+    "kind": "def"
+  },
+  "QuarticBelowHalf.window_tail": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "QuarticBelowHalf/Sequential.lean",
+    "kind": "theorem"
+  },
+  "QuarticBelowHalf.windowsV": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "QuarticBelowHalf/AverageData.lean",
+    "kind": "def"
+  },
+  "QuarticBelowHalf.word_square": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "QuarticBelowHalf/Arms.lean",
+    "kind": "theorem"
+  },
+  "QuarticBelowHalf.wt": {
+    "axioms": [
+      "Classical.choice",
+      "propext"
+    ],
+    "file": "QuarticBelowHalf/BasisData.lean",
+    "kind": "def"
+  }
+}
