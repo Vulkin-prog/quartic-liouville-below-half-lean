@@ -1,0 +1,56 @@
+import Statements
+import Chowla.GRH.Statement
+
+/-! # From half-plane nonvanishing to the primitive zero formulation
+
+The Euler pole at level one and gamma zeros in the closed left half-plane
+must be handled separately. No assumption on simplicity of zeros is used. -/
+
+open Complex DirichletCharacter
+
+namespace ZeroBridge
+
+/-- The two nontrivial-zero conventions agree, including on the imaginary axis. -/
+theorem primitive (right : DirichletLNonvanishingRightOfHalf)
+    (zeta : RiemannZetaZerosOnLine) : Chowla.DirichletGRH := by
+  intro q _ χ hp s hz ht
+  by_cases hq : q = 1
+  · subst q
+    rw [LFunction_modOne_eq] at hz
+    apply zeta s hz
+    · rintro ⟨n,rfl⟩
+      apply ht
+      refine ⟨-2 * ((n : ℤ) + 1), ?_, by push_cast; rfl⟩
+      simp only [Chowla.GRH.trivialZeros, ite_true]
+      exact ⟨n, rfl⟩
+    · rintro rfl
+      exact riemannZeta_one_ne_zero hz
+  have hχ : χ ≠ 1 := by
+    rintro rfl
+    exact hq (((isPrimitive_def _).mp hp).symm.trans conductor_one)
+  have hg : gammaFactor χ s ≠ 0 := by
+    intro h
+    apply ht
+    rcases χ.even_or_odd with he | ho
+    · obtain ⟨n,rfl⟩ := (gammaFactor_eq_zero_iff_of_even he).mp h
+      refine ⟨-2 * (n : ℤ), ?_, by push_cast; ring⟩
+      simp only [Chowla.GRH.trivialZeros, ite_eq_right hq, ite_eq_right he.not_odd]
+      exact ⟨n,rfl⟩
+    · obtain ⟨n,hn⟩ := (gammaFactor_eq_zero_iff_of_odd ho).mp h
+      refine ⟨-2 * (n : ℤ) - 1, ?_, ?_⟩
+      · simp only [Chowla.GRH.trivialZeros, ite_eq_right hq, ite_eq_left ho]
+        exact ⟨n,rfl⟩
+      · push_cast
+        linear_combination -hn
+  have hc : completedLFunction χ s = 0 := by
+    rw [LFunction_eq_completed_div_gammaFactor χ s (.inr hq)] at hz
+    exact (div_eq_zero_iff.mp hz).resolve_right hg
+  have hs : LFunction χ⁻¹ (1 - s) = 0 := by
+    rw [LFunction_eq_completed_div_gammaFactor _ _ (.inr hq),
+      hp.inv.completedLFunction_one_sub, inv_inv, hc, mul_zero, zero_div]
+  have h₁ := le_of_not_gt fun h => right q χ s h (.inl hχ) hz
+  have h₂ := le_of_not_gt fun h => right q χ⁻¹ (1-s) h (.inl (inv_ne_one.mpr hχ)) hs
+  rw [sub_re,one_re] at h₂
+  linarith
+
+end ZeroBridge

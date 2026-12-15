@@ -1,0 +1,603 @@
+import Unconditional
+import Mathlib.NumberTheory.ArithmeticFunction.Liouville
+import Mathlib.NumberTheory.Harmonic.Bounds
+import Mathlib.Data.Int.ModEq
+import Mathlib.Tactic.FieldSimp
+import Mathlib.Tactic.Ring
+import Mathlib.Topology.Algebra.InfiniteSum.Real
+import Mathlib.Algebra.BigOperators.Fin
+
+/-! # Windows and the quartic application. Adaptations and pins are listed in NOTICE. -/
+
+open Finset Real Filter ArithmeticFunction
+open scoped Classical Topology
+noncomputable section
+namespace WindowLaws
+
+/-- Positive starts in the integer class, including the upper endpoint. -/
+def progression (a d : ℤ) (N : ℕ) : Finset ℕ :=
+  (Icc 1 N).filter fun n : ℕ => (n:ℤ) ≡ a [ZMOD d]
+
+def weight (a d : ℤ) (n : ℕ) : ℝ := if (n:ℤ) ≡ a [ZMOD d] then 1 else 0
+
+def prefixSum (f : ℕ → ℝ) (N : ℕ) := ∑ n ∈ Icc 1 N, f n
+
+def avg (f : ℕ → ℝ) (N : ℕ) := prefixSum f N/N
+
+def band (U V : ℝ) := Ioc ⌊U⌋₊ ⌊V⌋₊
+
+def widening (l v : ℕ → ℝ) :=
+  (∀ᶠ n in atTop,1≤l n ∧ l n≤v n) ∧ Tendsto (fun n => log (v n/l n)) atTop atTop
+
+def harmonicMass (F : Finset ℕ) := ∑ n ∈ F, 1/(n:ℝ)
+
+def H (f : ℕ → ℝ) (I : Finset ℕ) := ∑ n∈I, f n/n
+
+def selected (a d : ℤ) (I : Finset ℕ) := I.filter fun n : ℕ => (n:ℤ) ≡ a [ZMOD d]
+
+def relative (a d : ℤ) (f : ℕ → ℝ) (I : Finset ℕ) :=
+  H f (selected a d I)/harmonicMass (selected a d I)
+
+def ordinary (a d : ℤ) (f : ℕ → ℝ) (N : ℕ) :=
+  (∑ n∈progression a d N, f n)/(progression a d N).card
+
+variable {δ U V X : ℝ} {l v : ℕ → ℝ} {f g : ℕ → ℝ}
+  {ε C : ℝ} {a b : ℕ}
+
+theorem lower {a d : ℤ} (hd : 0 < d) {N : ℕ} (hN : d.toNat ≤ N) :
+    N ≤ 2 * d.toNat * (progression a d N).card := by
+  let D := d.toNat
+  let b := ((a-1)%d).toNat
+  have hD : (D:ℤ) = d := Int.toNat_of_nonneg hd.le
+  have hD' : 0 < D := by omega
+  have hb : (b:ℤ) = (a-1)%d := Int.toNat_of_nonneg (Int.emod_nonneg _ hd.ne')
+  have hb' : b < D := by have := Int.emod_lt_of_pos (a-1) hd; omega
+  have hn : N / D ≤ (progression a d N).card := by
+    rw [← card_range (N/D)]
+    apply card_le_card_of_injOn (fun i => i*D + (b+1))
+    · intro i hi
+      have hm := Nat.mul_le_mul_right D (show i+1 ≤ N/D from mem_range.mp hi)
+      rw [Nat.succ_mul] at hm
+      have hl := Nat.div_mul_le_self N D
+      change i*D + (b+1) ∈ progression a d N
+      refine mem_filter.mpr ⟨mem_Icc.mpr ⟨(Nat.succ_pos b).trans_le (Nat.le_add_left _ _),
+        (Nat.add_le_add_left hb' _).trans (hm.trans hl)⟩,?_⟩
+      simp only [Nat.cast_add,Nat.cast_mul,Nat.cast_one,hD,hb]
+      apply Int.modEq_iff_dvd.mpr
+      refine ⟨(a-1)/d-i,?_⟩
+      rw [Int.emod_def]
+      ring
+    · exact fun _ _ _ _ he => Nat.eq_of_mul_eq_mul_right hD' (Nat.add_right_cancel he)
+  have h1 := Nat.div_add_mod N D
+  have h2 : D ≤ D*(N/D) := Nat.le_mul_of_pos_right D (Nat.div_pos hN hD')
+  have h3 := Nat.mod_lt N hD'
+  refine le_trans ?_ (Nat.mul_le_mul_left (2*D) hn)
+  rw [mul_assoc,two_mul]
+  omega
+
+theorem harmonic_Ioc (N : ℕ) : harmonicMass (Ioc 0 N) = harmonic N := by
+  have he : Ioc 0 N=Icc 1 N := by ext; simp [Nat.succ_le_iff]
+  simp [he,harmonicMass,harmonic_eq_sum_Icc]
+
+theorem band_add (h : U≤X) (h' : X≤V) :
+    harmonicMass (band U X)+harmonicMass (band X V)=harmonicMass (band U V) := by
+  have hd : Disjoint (band U X) (band X V) := by
+    rw [disjoint_left]
+    intro n hu hv
+    exact (mem_Ioc.mp hv).1.not_ge (mem_Ioc.mp hu).2
+  unfold harmonicMass
+  rw [← sum_union hd,band,band,band,Ioc_union_Ioc_eq_Ioc (Nat.floor_mono h) (Nat.floor_mono h')]
+
+theorem width_estimate (hu : 1≤U) (hv : U≤V) :
+    |harmonicMass (band U V)-log (V/U)| ≤ 1 := by
+  have hu' := zero_lt_one.trans_le hu
+  have hv' := hu'.trans_le hv
+  have hh := band_add hu'.le hv
+  simp only [band,Nat.floor_zero,harmonic_Ioc] at hh
+  rw [log_div hv'.ne' hu'.ne',abs_le]
+  unfold band
+  constructor <;> linarith [log_le_harmonic_floor _ hu'.le,log_le_harmonic_floor _ hv'.le,
+    harmonic_floor_le_one_add_log _ hu,harmonic_floor_le_one_add_log _ (hu.trans hv)]
+
+theorem band_diverges (hw : widening l v) :
+    Tendsto (fun n => harmonicMass (band (l n) (v n))) atTop atTop := by
+  apply tendsto_atTop.2
+  intro b
+  filter_upwards [hw.1,hw.2.eventually (eventually_ge_atTop (b+1))] with n h e
+  linarith [(abs_le.mp (width_estimate h.1 h.2)).1]
+
+/-- A signed Abel inequality. The upper bound on prefix sums may be negative
+on part of the range and no bound on the individual terms is required. -/
+theorem abel_le (hh : ∀ n, prefixSum f n ≤ C) (hab : a≤b) :
+    H f (Ioc a b) ≤ (C-prefixSum f a)/((a:ℝ)+1) := by
+  have hd : H f (Ioc a b)+(C-prefixSum f b)/((b:ℝ)+1)≤(C-prefixSum f a)/((a:ℝ)+1) := by
+    induction b,hab using Nat.le_induction with
+    | base => simp only [H,Ioc_self,sum_empty,zero_add,le_refl]
+    | succ n hn ih =>
+      have he : H f (Ioc a (n+1))=H f (Ioc a n)+f (n+1)/((n:ℝ)+1) := by
+        rw [H,H,sum_Ioc_succ_top hn,Nat.cast_succ]
+      have hp : prefixSum f (n+1)=prefixSum f n+f (n+1) :=
+        sum_Icc_succ_top (by omega) f
+      rw [he,Nat.cast_succ]
+      have hu := div_le_div_of_nonneg_left (sub_nonneg.mpr (hh (n+1)))
+        (by positivity : (0:ℝ)<(n:ℝ)+1) (by linarith : (n:ℝ)+1≤n+1+1)
+      refine le_trans (add_le_add le_rfl hu) ?_
+      rw [add_assoc,← add_div,hp,show f (n+1)+(C-(prefixSum f n+f (n+1)))=C-prefixSum f n by ring]
+      exact ih
+  exact le_trans (le_add_of_nonneg_right (div_nonneg (sub_nonneg.mpr (hh b)) (by positivity))) hd
+
+
+theorem H_sub (f g : ℕ → ℝ) (I : Finset ℕ) :
+    H (fun n => f n-g n) I=H f I-H g I := by simp [H,sub_div,sum_sub_distrib]
+
+theorem H_mul (c : ℝ) (f : ℕ → ℝ) (I : Finset ℕ) :
+    H (fun n => c*f n) I=c*H f I := by simp [H,mul_sum,mul_div_assoc]
+
+theorem H_const (c : ℝ) (I : Finset ℕ) :
+    H (fun _ => c) I=c*harmonicMass I := by
+  rw [harmonicMass,H,mul_sum]
+  apply sum_congr rfl
+  intro n _
+  ring
+
+theorem partial_cap (h : Tendsto (avg f) atTop (𝓝 0)) (he : 0<ε) :
+    ∃ C : ℝ, 0≤C ∧ ∀ n : ℕ, |prefixSum f n| ≤ ε*n+C := by
+  obtain ⟨M,hm⟩ := eventually_atTop.mp (Metric.tendsto_nhds.mp h ε he)
+  let C := ∑ n ∈ range M, |prefixSum f n|
+  have hc : 0≤C := sum_nonneg fun _ _ => abs_nonneg _
+  refine ⟨C,hc,fun n => ?_⟩
+  rcases lt_or_ge n M with hn|hn
+  · exact (single_le_sum (f:=fun t => |prefixSum f t|) (fun _ _ => abs_nonneg _)
+      (mem_range.mpr hn)).trans (le_add_of_nonneg_left (by positivity))
+  rcases Nat.eq_zero_or_pos n with rfl|hn'
+  · simpa [prefixSum]
+  have ht := hm n hn
+  rw [avg, Real.dist_eq,sub_zero,abs_div,abs_of_nonneg (Nat.cast_nonneg (α:=ℝ) n),
+    div_lt_iff₀ (by positivity)] at ht
+  linarith
+
+/-- The left endpoint can remain bounded while the right endpoint grows. -/
+theorem two_sided (he : 0≤ε) (hc : 0≤C)
+    (hh : ∀ n : ℕ, |prefixSum f n|≤ε*n+C) (hab : a≤b) :
+    |H f (Ioc a b)| ≤ ε*harmonicMass (Ioc a b)+2*(C+ε) := by
+  have h1 (g : ℕ → ℝ) (hg : ∀ n : ℕ, |prefixSum g n|≤ε*n+C) :
+      H g (Ioc a b)≤ε*harmonicMass (Ioc a b)+2*(C+ε) := by
+    have heq (n : ℕ) : prefixSum (fun i => g i-ε) n=prefixSum g n-ε*n := by
+      simp [prefixSum,sum_sub_distrib,mul_comm]
+    have h := abel_le (f:=fun i => g i-ε) (C:=C) (fun n => by
+      rw [heq];linarith [(abs_le.mp (hg n)).2]) hab
+    rw [H_sub,H_const,heq] at h
+    have hv : (C-(prefixSum g a-ε*a))/((a:ℝ)+1)≤2*(C+ε) := by
+      rw [div_le_iff₀ (by positivity)]
+      linarith [(abs_le.mp (hg a)).1,mul_nonneg hc (Nat.cast_nonneg (α:=ℝ) a)]
+    linarith
+  refine abs_le.mpr ⟨?_,h1 f hh⟩
+  have hx := h1 (fun n => -f n) (by simpa [prefixSum] using hh)
+  simp only [H,neg_div,sum_neg_distrib] at hx ⊢
+  linarith
+
+theorem constant_lower {q : ℤ} (r : ℤ) (hq : 0<q) (N : ℕ) :
+    prefixSum (fun n => 1-2*(q:ℝ)*weight r q n) N ≤ q := by
+  have h1 : prefixSum (weight r q) N=(#(progression r q N):ℝ) := by
+    simp [prefixSum,weight,progression]
+  have h2 : prefixSum (fun n => 1-2*(q:ℝ)*weight r q n) N =
+      (N:ℝ)-2*q*prefixSum (weight r q) N := by
+    simp [prefixSum,sum_sub_distrib,mul_sum]
+  rw [h2,h1]
+  have h3 : (q.toNat:ℝ)=(q:ℝ) := by exact_mod_cast Int.toNat_of_nonneg hq.le
+  rcases le_or_gt q.toNat N with h|h
+  · have hh : (N:ℝ)≤2*q.toNat*#(progression r q N) := by exact_mod_cast lower (a:=r) hq h
+    rw [h3] at hh
+    linarith
+  have he : (N:ℝ)<q.toNat := by exact_mod_cast h
+  have hv : 0≤2*(q:ℝ)*#(progression r q N) := by positivity
+  linarith
+
+theorem selected_H (f : ℕ → ℝ) (r q : ℤ) (I : Finset ℕ) :
+    H (fun n => weight r q n*f n) I=H f (selected r q I) := by
+  simp [H,weight,selected,sum_filter,ite_mul,ite_div]
+
+theorem denominator (r : ℤ) {q : ℤ} (hq : 0<q) (hab : a≤b) :
+    harmonicMass (Ioc a b)≤ 2*q*harmonicMass (selected r q (Ioc a b))+3*q := by
+  have hq' : 0<(q:ℝ) := by exact_mod_cast hq
+  have hx := abel_le (constant_lower r hq) hab
+  have hy : H (weight r q) (Ioc a b)=harmonicMass (selected r q (Ioc a b)) := by
+    simpa only [H,one_mul,mul_one,harmonicMass] using selected_H (fun _ => 1) r q (Ioc a b)
+  rw [H_sub,H_const,one_mul,H_mul,hy] at hx
+  have hl : -(2*(q:ℝ)*a)≤prefixSum (fun n => 1-2*q*weight r q n) a := by
+    have hp (n : ℕ) (_ : n∈Icc 1 a) : -(2*(q:ℝ)) ≤ 1-2*q*weight r q n := by
+      unfold weight; split <;> linarith
+    simpa [mul_comm,prefixSum] using sum_le_sum hp
+  have hu : ((q:ℝ)-prefixSum (fun n => 1-2*q*weight r q n) a)/((a:ℝ)+1)≤3*q := by
+    rw [div_le_iff₀ (by positivity)]
+    linarith [show 0≤(q:ℝ)*a by positivity]
+  linarith
+
+
+variable {r q : ℤ}
+
+theorem class_diverges (r : ℤ) (hq : 0<q) (hw : widening l v) :
+    Tendsto (fun i => harmonicMass (selected r q (band (l i) (v i)))) atTop atTop := by
+  apply tendsto_atTop.2
+  intro z
+  have hu : 0<(q:ℝ) := by exact_mod_cast hq
+  filter_upwards [hw.1,(band_diverges hw).eventually
+    (eventually_ge_atTop (2*(q:ℝ)*z+3*q))] with i hi hh
+  have he := denominator r hq (Nat.floor_mono hi.2)
+  refine le_of_mul_le_mul_left ?_ (show (0:ℝ)<2*q by positivity)
+  unfold band at *
+  linarith
+
+/-- Any periodic-weighted ordinary limit gives the conditional harmonic limit.
+All arithmetic is done with the actual mass in the requested residue class. -/
+theorem transfer (hq : 0<q) (hw : widening l v)
+    (h : Tendsto (avg (fun n => weight r q n*(f n-δ))) atTop (𝓝 0)) :
+    Tendsto (fun i => relative r q f (band (l i) (v i))) atTop (𝓝 δ) := by
+  have hu : 0<(q:ℝ) := by exact_mod_cast hq
+  apply Metric.tendsto_nhds.mpr
+  intro η he
+  let ε := η/(4*q)
+  have he' : 0<ε := by unfold ε;positivity
+  obtain ⟨C,hc,hc'⟩ := partial_cap h he'
+  have heq : ε*(2*q)=η/2 := by unfold ε;field_simp;ring
+  have hd := class_diverges r hq hw
+  filter_upwards [hw.1,hd.eventually_gt_atTop 0,
+    hd.eventually_gt_atTop ((ε*(3*q)+2*(C+ε))/(η/2))] with i hi h₁ h₂
+  let I := band (l i) (v i)
+  have ha := two_sided he'.le hc hc' (Nat.floor_mono hi.2)
+  rw [selected_H,H_sub,H_const] at ha
+  have hd' := mul_le_mul_of_nonneg_left (denominator r hq (Nat.floor_mono hi.2)) he'.le
+  rw [Real.dist_eq,relative,div_sub' h₁.ne',mul_comm _ δ,abs_div,abs_of_pos h₁,div_lt_iff₀ h₁]
+  have h3 := (div_lt_iff₀ (half_pos he)).mp h₂
+  have h4 := congrArg (fun z => z*harmonicMass (selected r q I)) heq
+  dsimp only [I,band] at *
+  linarith
+
+theorem prefix_transfer (hq : 0<q)
+    (h : Tendsto (avg (fun n => weight r q n*(f n-δ))) atTop (𝓝 0)) :
+    Tendsto (ordinary r q f) atTop (𝓝 δ) := by
+  apply Metric.tendsto_nhds.mpr
+  intro ε he
+  have hu : 0<(q:ℝ) := by exact_mod_cast hq
+  filter_upwards [Metric.tendsto_nhds.mp h (ε/(2*q)) (by positivity),
+    eventually_ge_atTop q.toNat,eventually_gt_atTop 0] with N hn ht hn'
+  have h₁ := lower (a:=r) hq ht
+  have h₂ : (N:ℝ)≤2*q*#(progression r q N) := by
+    have hx : (q.toNat:ℝ)=(q:ℝ) := by exact_mod_cast Int.toNat_of_nonneg hq.le
+    rw [←hx]; exact_mod_cast h₁
+  have hp : (0:ℝ)<#(progression r q N) := by
+    by_contra! ht'
+    have h₃ := mul_le_mul_of_nonneg_left ht' (by positivity : (0:ℝ)≤2*q)
+    linarith [show 0<(N:ℝ) by positivity]
+  have hx : prefixSum (fun n => weight r q n*(f n-δ)) N =
+      (∑ n∈progression r q N, f n)-δ*#(progression r q N) := by
+    simp only [prefixSum,progression,weight,ite_mul,one_mul,zero_mul,←sum_filter,sum_sub_distrib,
+      sum_const,nsmul_eq_mul,mul_comm δ]
+  rw [avg,hx,Real.dist_eq,sub_zero,abs_div,abs_of_nonneg (Nat.cast_nonneg (α:=ℝ) N),
+    div_lt_div_iff₀ (by positivity) (by positivity)] at hn
+  rw [ordinary,Real.dist_eq,div_sub' hp.ne',mul_comm _ δ,abs_div,abs_of_pos hp,div_lt_iff₀ hp]
+  apply lt_of_mul_lt_mul_right _ (by positivity : 0≤2*(q:ℝ))
+  linarith [mul_le_mul_of_nonneg_left h₂ he.le]
+
+end WindowLaws
+end
+
+open Finset Real Filter ArithmeticFunction
+open scoped Classical Topology
+noncomputable section
+namespace WindowLaws
+
+variable {ι : Type} {I : Finset ι} {A B : ι → ℕ} {r q : ℤ} {s : ι → ℤ}
+
+/-- Positive slopes with pairwise distinct roots. -/
+def Separate (I : Finset ι) (A B : ι → ℕ) :=
+  (∀ i∈I, 0<A i) ∧ ∀ i∈I, ∀ j∈I, i≠j → A i*B j≠A j*B i
+
+def product (I : Finset ι) (A B : ι → ℕ) (n : ℕ) :=
+  ∏ i∈I, (liouville (A i*n+B i):ℝ)
+
+def signWord (I : Finset ι) (A B : ι → ℕ) (s : ι → ℤ) (n : ℕ) : ℝ :=
+  if ∀ i∈I, liouville (A i*n+B i)=s i then 1 else 0
+
+/-- Specialization of the unconditional complex affine limit, proved in the external join. -/
+def AllAffine : Prop :=
+  ∀ (ι : Type) (I : Finset ι) (A B : ι → ℕ), I.Nonempty → Separate I A B →
+    ∀ r q : ℤ, 0<q → Tendsto (avg (fun n => weight r q n*product I A B n)) atTop (𝓝 0)
+
+/-- Two exact normalizations, on all prefixes and on arbitrary harmonic windows. -/
+def Both (r q : ℤ) (f : ℕ → ℝ) (δ : ℝ) :=
+  Tendsto (ordinary r q f) atTop (𝓝 δ) ∧
+  ∀ l v, widening l v → Tendsto (fun i => relative r q f (band (l i) (v i))) atTop (𝓝 δ)
+
+theorem both {f : ℕ → ℝ} {δ : ℝ} (hq : 0<q)
+    (h : Tendsto (avg (fun n => weight r q n*(f n-δ))) atTop (𝓝 0)) :
+    Both r q f δ :=
+  ⟨prefix_transfer hq h,fun _ _ hw => transfer hq hw h⟩
+
+theorem product_limit (h : AllAffine) (hi : I.Nonempty) (hs : Separate I A B)
+    (r : ℤ) (hq : 0<q) : Both r q (product I A B) 0 := by
+  apply both hq
+  simpa only [sub_zero] using h _ I A B hi hs r q hq
+
+theorem liouville_sign {n : ℕ} (hn : 0<n) : liouville n=1 ∨ liouville n= -1 := by
+  rw [liouville_apply hn.ne']
+  rcases Nat.even_or_odd (cardFactors n) with h|h
+  · exact Or.inl h.neg_one_pow
+  exact Or.inr h.neg_one_pow
+
+theorem word_identity (ha : Separate I A B) (hs : ∀ i∈I, s i=1 ∨ s i= -1)
+    {n : ℕ} (hn : 0<n) :
+    signWord I A B s n - ((2:ℝ)^#I)⁻¹ =
+      ∑ J∈I.powerset.erase ∅, (((2:ℝ)^#I)⁻¹*∏ i∈J,(s i:ℝ))*product J A B n := by
+  let f (i : ι) := (s i:ℝ)*(liouville (A i*n+B i):ℝ)
+  have hx (i : ι) (hi : i∈I) : 1+f i =
+      if liouville (A i*n+B i)=s i then (2:ℝ) else 0 := by
+    have h := ha.1 i hi
+    unfold f
+    rcases liouville_sign (by positivity : 0<A i*n+B i) with hl|hl <;>
+      rcases hs i hi with h'|h' <;> norm_num [hl,h']
+  have hy : (∑ J∈I.powerset,∏ i∈J, f i) = (2:ℝ)^#I * signWord I A B s n := by
+    rw [←prod_one_add,prod_congr rfl hx,prod_ite_zero,prod_const,signWord]
+    split <;> simp
+  have hz := sum_erase_add I.powerset (fun J => ∏ i∈J,f i) (empty_mem_powerset I)
+  rw [hy,prod_empty] at hz
+  have he (J : Finset ι) (_hj : J∈I.powerset.erase ∅) :
+      (((2:ℝ)^#I)⁻¹*∏ i∈J,(s i:ℝ))*product J A B n=((2:ℝ)^#I)⁻¹*∏ i∈J,f i := by
+    rw [product,mul_assoc,←prod_mul_distrib]
+  rw [sum_congr rfl he,←mul_sum,show (∑ J∈I.powerset.erase ∅,∏ i∈J,f i)=
+      (2:ℝ)^#I*signWord I A B s n-1 by linarith]
+  field_simp
+
+theorem words_limit (h : AllAffine) (ha : Separate I A B) (hs : ∀ i∈I, s i=1 ∨ s i= -1)
+    (r : ℤ) (hq : 0<q) :
+    Both r q (signWord I A B s) (((2:ℝ)^#I)⁻¹) := by
+  let T := I.powerset.erase ∅
+  let c (J : Finset ι) := ((2:ℝ)^#I)⁻¹*∏ i∈J,(s i:ℝ)
+  let f (J : Finset ι) := fun n => weight r q n*product J A B n
+  have H (J : Finset ι) (hj : J∈T) :
+      Tendsto (fun N => c J*avg (f J) N) atTop (𝓝 0) := by
+    obtain ⟨hn,hu⟩ := mem_erase.mp hj
+    have hk := mem_powerset.mp hu
+    have hl : Separate J A B := ⟨fun i hi => ha.1 i (hk hi),
+      fun i hi j ht => ha.2 i (hk hi) j (hk ht)⟩
+    simpa only [f,mul_zero] using
+      (h _ J A B (ne_empty_iff_nonempty.mp hn) hl r q hq).const_mul (c J)
+  have ht := tendsto_finsetSum T H
+  simp only [sum_const_zero] at ht
+  apply both hq
+  refine ht.congr' (Eventually.of_forall fun N => ?_)
+  simp only [avg,prefixSum,← mul_div_assoc,←sum_div,mul_sum]
+  rw [sum_comm]
+  congr 1
+  apply sum_congr rfl
+  intro n hn
+  rw [word_identity ha hs (mem_Icc.mp hn).1,mul_sum]
+  apply sum_congr rfl
+  intro J _
+  unfold c f
+  ring
+
+end WindowLaws
+end
+
+open Finset Real Filter ArithmeticFunction
+open scoped Classical Topology
+noncomputable section
+namespace WindowLaws
+
+/-- Exactly the ordering from (1) in the article. -/
+def slopes : Fin 4 → ℕ := ![1,1,3,3]
+
+def offsets : Fin 4 → ℕ := ![0,1,1,2]
+
+def quartic (n : ℕ) : ℝ := (liouville n:ℝ) * liouville (n+1) *
+    liouville (3*n+1) * liouville (3*n+2)
+
+def stepProduct (h n : ℕ) : ℝ := (liouville n:ℝ) * liouville (n+h) *
+    liouville (n+2*h) * liouville (n+3*h)
+
+theorem canonical_separate : Separate univ slopes offsets := by
+  unfold Separate slopes offsets
+  decide
+
+theorem canonical_eq : product univ slopes offsets=quartic := by
+  ext n
+  rw [product,Fin.prod_univ_four]
+  simp [slopes,offsets,quartic]
+
+theorem step_separate {h : ℕ} (hh : 0<h) (m : ℕ) :
+    Separate (univ : Finset (Fin m)) (fun _ => 1) (fun i => i.val*h) := by
+  refine ⟨fun _ _ => one_pos,fun i _ j _ hn he => hn (Fin.ext ?_)⟩
+  simp only [one_mul] at he
+  exact Nat.eq_of_mul_eq_mul_right hh he.symm
+
+theorem step_eq (h : ℕ) :
+    product (univ : Finset (Fin 4)) (fun _ => 1) (fun i => i.val*h)=stepProduct h := by
+  ext n
+  rw [product,Fin.prod_univ_four]
+  change (liouville (1*n+0*h):ℝ) * liouville (1*n+1*h) * liouville (1*n+2*h) *
+    liouville (1*n+3*h) = _
+  simp [stepProduct]
+
+variable {r q : ℤ} {h m : ℕ} {s : Fin m → ℤ}
+
+theorem sign_of_product {ι : Type} {I : Finset ι} {A B : ι → ℕ} (ha : Separate I A B)
+    {n : ℕ} (hn : 0<n) : product I A B n=1 ∨ product I A B n= -1 := by
+  rw [←sq_eq_one_iff]
+  unfold product
+  rw [←prod_pow]
+  apply prod_eq_one
+  intro i hi
+  have hx := ha.1 i hi
+  rcases liouville_sign (by positivity : 0<A i*n+B i) with he|he <;> simp [he]
+
+theorem sign_mass {ι : Type} {I : Finset ι} {A B : ι → ℕ} (h : AllAffine)
+    (hi : I.Nonempty) (ha : Separate I A B) (r : ℤ) (hq : 0<q)
+    {t : ℝ} (ht : t=1 ∨ t= -1) :
+    Both r q (fun n => if product I A B n=t then 1 else 0) (1/2) := by
+  apply both hq
+  have hx := (h _ I A B hi ha r q hq).const_mul (t/2)
+  rw [mul_zero] at hx
+  refine hx.congr' (Eventually.of_forall fun N => ?_)
+  simp only [avg,prefixSum,←mul_div_assoc,mul_sum]
+  congr 1
+  apply sum_congr rfl
+  intro n hn
+  rcases sign_of_product ha (mem_Icc.mp hn).1 with hh|hh <;> rcases ht with he|he <;>
+    norm_num [he,hh] <;> ring
+
+/-- Main theorem strengthened to two zero limits, for every progression. -/
+theorem main_bounds (p : AllAffine) (r : ℤ) (hq : 0<q) (hh : 0<h) :
+    Both r q quartic 0 ∧ Both r q (stepProduct h) 0 := by
+  rw [←canonical_eq,←step_eq]
+  exact ⟨product_limit p univ_nonempty canonical_separate r hq,
+    product_limit p univ_nonempty (step_separate hh 4) r hq⟩
+
+theorem signs (p : AllAffine) (r : ℤ) (hq : 0<q) {t : ℝ} (ht : t=1 ∨ t= -1) :
+    Both r q (fun n => if quartic n=t then 1 else 0) (1/2) := by
+  rw [←canonical_eq]
+  exact sign_mass p univ_nonempty canonical_separate r hq ht
+
+theorem canonical_words (p : AllAffine) (r : ℤ) (hq : 0<q)
+    (t : Fin 4 → ℤ) (ht : ∀ i, t i=1 ∨ t i= -1) :
+    Both r q (signWord univ slopes offsets t) (1/16) := by
+  simpa only [card_univ,Fintype.card_fin,show ((2:ℝ)^4)⁻¹=1/16 by norm_num] using
+    words_limit (s:=t) p canonical_separate (fun i _ => ht i) r hq
+
+/-- All words at every fixed positive step. This includes lengths four, five, and six. -/
+theorem step_words (p : AllAffine) (r : ℤ) (hq : 0<q)
+    (hh : 0<h) (hs : ∀ i, s i=1 ∨ s i= -1) :
+    Both r q (signWord univ (fun _ => 1) (fun i => i.val*h) s) (((2:ℝ)^m)⁻¹) := by
+  simpa only [card_univ,Fintype.card_fin] using
+    words_limit (s:=s) p (step_separate hh m) (fun i _ => hs i) r hq
+
+end WindowLaws
+end
+
+open Finset Real Filter ArithmeticFunction
+open scoped Classical Topology
+noncomputable section
+namespace WindowLaws
+
+/-- No unproved input. All shifts, slopes, moduli and words are fixed before taking limits. -/
+theorem discharge : AllAffine := by
+  intro ι I A B hi hs r q hq
+  let e := (Fintype.equivFin I).symm
+  let a := fun i => A (e i)
+  let b := fun i => (B (e i):ℤ)
+  have hk : 0<Fintype.card I := by rw [Fintype.card_coe]; exact card_pos.mpr hi
+  have ha : ∀ i, 0<a i := fun i => hs.1 _ (e i).property
+  have hb (i j) (h : i≠j) : (a i:ℤ)*b j≠(a j:ℤ)*b i := by
+    have hn : (e i).val≠(e j).val := fun he => h (e.injective (Subtype.ext he))
+    dsimp only [a,b]
+    exact_mod_cast hs.2 _ (e i).property _ (e j).property hn
+  let c (n : ℕ) := (weight r q n:ℂ)
+  have hc : Function.Periodic c q.toNat := by
+    intro n
+    simp only [c,weight,Nat.cast_add,Int.toNat_of_nonneg hq.le,Int.add_modulus_modEq_iff]
+  have ht := UnconditionalChowla.affine (m:=0) hk a b ha hb ∅ (fun _ => 1)
+    (by simp) (fun _ => 1) (fun _ => 0) (by simp) (fun _ => 2) (by simp) (by simp)
+    c q.toNat (by omega) hc
+  have ht' := (Complex.continuous_re.tendsto _).comp ht
+  rw [Complex.zero_re] at ht'
+  refine ht'.congr' (Eventually.of_forall fun N => ?_)
+  have he (n : ℕ) :
+      (∏ i, (liouville (((a i:ℤ)*(n:ℤ)+b i).toNat):ℂ))=(product I A B n : ℂ) := by
+    rw [product,Complex.ofReal_prod,prod_subtype I (fun x => Iff.rfl : ∀ x, x∈I ↔ x∈I)]
+    refine (prod_congr rfl ?_).trans (e.prod_comp (fun i => ((liouville (A i*n+B i):ℝ):ℂ)))
+    intro i _
+    rw [Complex.ofReal_intCast,show ((a i:ℤ)*(n:ℤ)+b i).toNat = A (e i)*n+B (e i) by
+      unfold a b;rw [← Nat.cast_mul,← Nat.cast_add,Int.toNat_natCast]]
+  simp only [Function.comp_apply,notMem_empty,ite_false,Fintype.prod_empty,mul_one,he]
+  rw [avg,prefixSum,Chowla.Paper.sum_starts]
+  conv_rhs => rw [←Complex.ofReal_re ((∑ n∈range N,weight r q (n+1)*product I A B (n+1))/(N:ℝ))]
+  simp only [Complex.ofReal_div,Complex.ofReal_sum,Complex.ofReal_mul,Complex.ofReal_natCast,c]
+
+end WindowLaws
+end
+
+open Finset Real Filter ArithmeticFunction
+open scoped Classical Topology
+noncomputable section
+namespace WindowLaws
+
+theorem all_products {ι : Type} (I : Finset ι) (A B : ι → ℕ)
+    (hi : I.Nonempty) (ha : Separate I A B) (r q : ℤ) (hq : 0<q) :
+    Both r q (product I A B) 0 := product_limit discharge hi ha r hq
+
+theorem all_words {ι : Type} (I : Finset ι) (A B : ι → ℕ)
+    (ha : Separate I A B) (s : ι → ℤ) (hs : ∀ i∈I, s i=1 ∨ s i= -1)
+    (r q : ℤ) (hq : 0<q) : Both r q (signWord I A B s) (((2:ℝ)^#I)⁻¹) :=
+  words_limit discharge ha hs r hq
+
+/-- Theorems 1.1 and 10.5 and Proposition 10.6, with convergence to zero. -/
+theorem quartic_limits (r q : ℤ) (hq : 0<q) (h : ℕ) (hh : 0<h) :
+    Both r q quartic 0 ∧ Both r q (stepProduct h) 0 :=
+  main_bounds discharge r hq hh
+
+theorem canonical_zero (r q : ℤ) (hq : 0<q) :
+    Both r q quartic 0 :=
+  (quartic_limits r q hq 1 one_pos).1
+
+theorem signs_exact (r q : ℤ) (hq : 0<q) (t : ℝ) (ht : t=1 ∨ t= -1) :
+    Both r q (fun n => if quartic n=t then 1 else 0) (1/2) :=
+  signs discharge r hq ht
+
+theorem sixteenths (r q : ℤ) (hq : 0<q)
+    (t : Fin 4 → ℤ) (ht : ∀ i, t i=1 ∨ t i= -1) :
+    Both r q (signWord univ slopes offsets t) (1/16) :=
+  canonical_words discharge r hq t ht
+
+theorem steps_exact (r q : ℤ) (hq : 0<q) (k h : ℕ) (hh : 0<h)
+    (s : Fin k → ℤ) (hs : ∀ i, s i=1 ∨ s i= -1) :
+    Both r q (signWord univ (fun _ => 1) (fun i => i.val*h) s) (((2:ℝ)^k)⁻¹) :=
+  step_words discharge r hq hh hs
+
+/-- Ordinary affine correlations with signed offsets, without a periodic weight. -/
+theorem signed_affine {k : ℕ} (hk : 0<k) (a : Fin k → ℕ) (b : Fin k → ℤ)
+    (ha : ∀ i, 0<a i) (hb : ∀ i j, i≠j → (a i:ℤ)*b j≠(a j:ℤ)*b i) :
+    Tendsto (avg (fun n => ∏ i, (liouville ((a i*(n:ℤ))+b i).toNat : ℝ))) atTop (𝓝 0) := by
+  have ht := UnconditionalChowla.affine (m:=0) hk a b ha hb ∅ (fun _ => 1)
+    (by simp) (fun _ => 1) (fun _ => 0) (by simp) (fun _ => 2) (by simp) (by simp)
+    (fun _ => 1) 1 one_pos (fun _ => rfl)
+  have ht' := (Complex.continuous_re.tendsto _).comp ht
+  rw [Complex.zero_re] at ht'
+  refine ht'.congr' (Eventually.of_forall fun N => ?_)
+  simp only [Function.comp_apply,notMem_empty,ite_false,Fintype.prod_empty,mul_one,one_mul]
+  rw [avg,prefixSum,Chowla.Paper.sum_starts]
+  norm_cast
+
+/-- Corollary 10.3 without any exceptional prefix lengths.
+The finitely many nonpositive inputs have the value zero. -/
+theorem parameterized (a : ℤ) (q : ℕ) (hq : 0<q) :
+    Tendsto (avg (fun n => quartic ((q:ℤ)*n+a).toNat)) atTop (𝓝 0) := by
+  let A := fun i => slopes i*q
+  let B := fun i => (slopes i:ℤ)*a+offsets i
+  have ha (i : Fin 4) : 0<A i := Nat.mul_pos (canonical_separate.1 i (mem_univ i)) hq
+  have hb (i j : Fin 4) (h : i≠j) : (A i:ℤ)*B j≠(A j:ℤ)*B i := by
+    intro he
+    apply canonical_separate.2 i (mem_univ i) j (mem_univ j) h
+    apply Nat.eq_of_mul_eq_mul_right hq
+    unfold A B at he
+    push_cast at he
+    zify
+    linarith
+  have hx (n : ℕ) :
+      (∏ i, (liouville (((A i:ℤ)*(n:ℤ))+B i).toNat : ℝ))=quartic ((q:ℤ)*n+a).toNat := by
+    let t := (q:ℤ)*n+a
+    have he (i : Fin 4) : (A i:ℤ)*n+B i=(slopes i:ℤ)*t+offsets i := by
+      unfold A B t;push_cast;ring
+    rw [Fin.prod_univ_four]
+    simp only [he]
+    change (liouville (1*t+0).toNat:ℝ)*liouville (1*t+1).toNat*
+      liouville (3*t+1).toNat*liouville (3*t+2).toNat=quartic t.toNat
+    rcases le_or_gt 0 t with hl|hl
+    · simp only [one_mul,add_zero,quartic]
+      rw [show (t+1).toNat=t.toNat+1 by omega,
+        show (3*t+1).toNat=3*t.toNat+1 by omega,
+        show (3*t+2).toNat=3*t.toNat+2 by omega]
+    · simp [one_mul,Int.toNat_eq_zero.mpr hl.le,quartic]
+  simpa only [hx] using signed_affine (by decide : 0<4) A B ha hb
+
+end WindowLaws
+end

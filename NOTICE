@@ -12,3 +12,6 @@ author's published b42 score data for this article. The score files themselves
 are external inputs. Attribution and reproduction details are in
 docs/six-letters.md. The mathematical note and the supplementary price
 table may be reused under CC BY 4.0 with attribution to Brice Pouly.
+
+For the independent ordinary Chowla application, see scripts/chowla/NOTICE,
+ERDOS-NOTICE, GRH-NOTICE and GRH-ATTRIBUTION.md in that directory.

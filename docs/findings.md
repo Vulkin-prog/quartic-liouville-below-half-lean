@@ -40,12 +40,16 @@ Boolean code of the five-letter Lean development.
 
 ## Correspondence
 
+The [separate Chowla build](chowla.md) gives unconditional arithmetic conclusions.
+The entries below distinguish those results from progress on the original
+methods and their hypotheses.
+
 | Source | Lean result or concrete outstanding work |
 |---|---|
-| Theorem 1.1 | Open here. The exact integer recurrence is a separate calculation. A proof still needs the affine lift, the ergodic reduction, vertical disintegration and the universal circle inequality. |
-| Corollary 1.2 | `sign_floor`, `four_mass` and `four_floor` give the finite-law assertion including arbitrary orderings. Vanishing of the 14 proper nonempty moments and the quartic estimate on the fixed class are inputs. |
-| Theorem 1.3 | The three count implications are `published_five`, `sharpened_six` and `step_second`. See the different hypotheses in §§6–8 below. The passage to natural density, including the terminal-window extraction for the specified words, remains outside Lean. |
-| Theorem 1.4 | Depends on the unproved entropy bridge in §9. |
+| Theorem 1.1 | `WindowLaws.quartic_limits` proves convergence to zero on the exact windows. The original proof still needs the affine lift, the ergodic reduction, vertical disintegration and the universal circle inequality. |
+| Corollary 1.2 | `sign_floor`, `four_mass` and `four_floor` give the finite-law assertion including arbitrary orderings. The separate proof gives the exact limits by `signs_exact`, `sixteenths` and `steps_exact`. |
+| Theorem 1.3 | The three count implications are `published_five`, `sharpened_six` and `step_second`. See the different hypotheses in §§6–8 below. `WindowLaws.steps_exact` gives actual natural and harmonic densities for every fixed word. |
+| Theorem 1.4 | Equality for Liouville follows from the exact frequencies and zero bias, with the entropy identification in prose. The original bridge in §9 is pending. |
 | Proposition 2.1 | `majority_mean`, `endpoints` and `all_endpoints` prove the oriented law and both directions of the endpoint characterization. The underlying polynomial identity is `dyadic_product`. |
 | Corollary 2.2 | `class_defect` gives the exact threshold for an oriented law. Only the sum of the three upper bounds is needed. The fixed-class harmonic reindexing and the two-point limit have to be supplied. |
 | Lemma 3.1 | Missing. One needs a joint countable sign law with all the stated affine invariances, the class-preserving arithmetic transfer and orthogonality at distinct coordinates. A finite marginal gives none of the required simultaneous extractions by itself. |
@@ -63,10 +67,10 @@ Boolean code of the five-letter Lean development.
 | Lemmas 9.2, 9.3 and 9.4 | Require entropy identities for restrictions, the joint profinite law and centring on all finite cyclic components. These are separate from sign reversal of a finite marginal. |
 | Lemma 9.5 and Proposition 9.6 | The characteristic-factor transfer inside the original law and transport of the fibre costs remain open. |
 | Lemma 10.1 | Proved by `ordinary_bound` in the sequential ε-form, for real normed spaces. `logWindows` uses just the integer windows from the hypothesis. `ratioV` uses $r=k/j\ge1$. The filter can be the restriction of `atTop` to the complement of the exceptional set. |
-| Proposition 10.2 | The simultaneous arithmetic isotopy statement for even affine products is missing, in particular construction of a single exceptional set for all rational ratios. |
-| Corollary 10.3 | Conditional application of `ordinary_bound`. The harmonic and arithmetic hypotheses for the parametrized progression are outstanding. |
-| Theorem 10.5 | The pointwise dyadic identity is proved. A proof needs the ordinary two-point estimate, control of the quarter-shell boundary errors and a diagonal selection over almost extremal prefixes. The transfer with isotopy does not give this all-prefix conclusion. |
-| Proposition 10.6 | `cancel_four`, `ap_interval` and `ap_ordinary` on the parametrized sequence. The arithmetic two-point estimate is external. Translation by one does not preserve the class $0\bmod 3$ for the canonical quartic. |
+| Proposition 10.2 | `signed_affine` for distinct roots, with reduction of repeated roots in prose. |
+| Corollary 10.3 | `WindowLaws.parameterized` gives zero without an exceptional set. |
+| Theorem 10.5 | `canonical_zero` covers the integer prefixes. For real endpoints multiply by the floor-to-endpoint ratio tending to one. The pointwise dyadic identity is proved. The original proof needs the ordinary two-point estimate, control of the quarter-shell boundary errors and a diagonal selection over almost extremal prefixes. The transfer with isotopy does not give this all-prefix conclusion. |
+| Proposition 10.6 | `cancel_four`, `ap_interval` and `ap_ordinary` on the parametrized sequence. `quartic_limits` gives the ordinary limit zero without the divisibility restriction. Translation by one does not preserve the class $0\bmod 3$ for the canonical quartic. |
 | Theorem 11.1 and Lemma C.1 | The squarefree local densities, order of the two limits and signed-energy estimate require a fixed-side correlation result retaining the finite coordinate. No uniformity in varying moduli is assumed here. |
 | Theorem D.1 | `dyadic_product` checks the integral representative. The finite rational overlap enumeration and exhaustiveness up to affine symmetries remain outside Lean. |
 | Propositions E.1 and E.2 | The mod-three mixture and finite-prime local factors require separate valuation counts and harmonic tail estimates. |
@@ -76,7 +80,7 @@ of the analytic and ergodic inputs above. An alternative to the direct
 large-table proof was implemented for short words. A next finite project
 would be to make the price table into a checked proof object by treating
 the word search as a tree of pruned suffixes and verifying the inequalities
-at each internal node. This would still leave the harmonic input separate.
+at each internal node. The harmonic input is now available from the separate build.
 
 The article is unchanged. The project is a partial record under development.
 No submission, publication of a revised paper or external acceptance is implied.

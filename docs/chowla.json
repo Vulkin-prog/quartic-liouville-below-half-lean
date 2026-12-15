@@ -1,0 +1,284 @@
+{
+  "lean": "v4.37.0-rc2",
+  "mathlib": "0c200c9b54fe785fbaeea52be8f47c60245788bc",
+  "ports": {
+    "chowla": {
+      "top": "OrdinarySources",
+      "source": "https://github.com/Vlado-V/ordinary-chowla/tree/eb022d3b81880c295389e55757edebb56e03eb8d",
+      "modules": 3287,
+      "modified_files": 128,
+      "changes": 193,
+      "manifest_sha256": "692e577ba3db963f3e0b33f6605e73da2a67ade816ad103af76e9ce78d121942"
+    },
+    "grh": {
+      "top": "New.Main",
+      "source": "https://github.com/Goldbach-Proofs/binary-goldbach-chowla/tree/ed8973cdab5372e520a9be0f301d96791eddc615",
+      "modules": 802,
+      "modified_files": 133,
+      "changes": 296,
+      "manifest_sha256": "7b6126175e964cc9cd966ff9009baecddb49ec28442af18ada70512543851c00"
+    }
+  },
+  "source_sha256": {
+    "ZeroBridge": "680b301b7950d69f6fb65db6b1eb7566a2d03e9eb5ed7102c0d95fca67b06f5b",
+    "GRHBridge": "dea66cb27175121e7297bbc0cc0225bfdb9cb2a817d1257a2ca194f25ffa6934",
+    "Unconditional": "02d5327e2dd91c3bbe4b7f91209ca489248577f498bb95f9bf20034e4884f615",
+    "Application": "d6148a3bbd56f2c783db9391337432831d02d237ce48b4c65e7e0c9ddee0450a"
+  },
+  "axioms": {
+    "ZeroBridge.realize": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Chowla.shift_chowla": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "UnconditionalChowla.shifts": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "UnconditionalChowla.patterns": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "UnconditionalChowla.affine": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "UnconditionalChowla.localCriterion": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "UnconditionalChowla.localUniformity": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "WindowLaws.lower": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "WindowLaws.harmonic_Ioc": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "WindowLaws.band_add": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "WindowLaws.width_estimate": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "WindowLaws.band_diverges": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "WindowLaws.abel_le": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "WindowLaws.H_sub": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "WindowLaws.H_mul": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "WindowLaws.H_const": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "WindowLaws.partial_cap": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "WindowLaws.two_sided": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "WindowLaws.constant_lower": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "WindowLaws.selected_H": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "WindowLaws.denominator": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "WindowLaws.class_diverges": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "WindowLaws.transfer": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "WindowLaws.prefix_transfer": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "WindowLaws.both": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "WindowLaws.product_limit": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "WindowLaws.liouville_sign": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "WindowLaws.word_identity": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "WindowLaws.words_limit": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "WindowLaws.canonical_separate": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "WindowLaws.canonical_eq": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "WindowLaws.step_separate": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "WindowLaws.step_eq": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "WindowLaws.sign_of_product": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "WindowLaws.sign_mass": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "WindowLaws.main_bounds": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "WindowLaws.signs": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "WindowLaws.canonical_words": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "WindowLaws.step_words": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "WindowLaws.discharge": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "WindowLaws.all_products": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "WindowLaws.all_words": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "WindowLaws.quartic_limits": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "WindowLaws.canonical_zero": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "WindowLaws.signs_exact": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "WindowLaws.sixteenths": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "WindowLaws.steps_exact": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "WindowLaws.signed_affine": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "WindowLaws.parameterized": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "checks": [
+    [
+      "leanchecker",
+      "--verbose",
+      "Application"
+    ]
+  ],
+  "status": "accepted",
+  "scope": "External proof port and application. Separate from the Palomar comparison."
+}

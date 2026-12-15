@@ -1,0 +1,6 @@
+import ZeroBridge
+import New.Main
+
+/-- Primitive Dirichlet GRH in the precise zero convention used by ordinary Chowla. -/
+theorem ZeroBridge.realize : Chowla.DirichletGRH :=
+  ZeroBridge.primitive New.grh (New.zeta_zeros_on_line New.grh)

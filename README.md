@@ -1,8 +1,15 @@
 # An explicit bound below one half for a quartic Liouville correlation
 
 Partial Lean 4.37.0-rc2 formalization of [Brice Pouly’s article](https://doi.org/10.5281/zenodo.24443184).
-This is a single prospective Palomar record. The main analytic quartic bound
-remains open in Lean.
+This is a single prospective Palomar record.
+A [separately checked Lean proof](docs/chowla.md) now gives **limit zero**
+for both quartics in every fixed residue class, for all prefixes and all
+widening harmonic windows. Every fixed word at any positive step has exact
+frequency $2^{-k}$. This route uses proofs by Vojdanovski and the GRH
+development in binary-goldbach-chowla. See [the reproduction commands](scripts/chowla/README.md),
+[credits](scripts/chowla/NOTICE) and [axiom report](docs/chowla.json).
+The original ergodic argument and several ancillary results are still open
+in this project. The separate proof is outside the comparator target.
 
 * [Dyadic laws](QuarticBelowHalf/Dyadic.lean) include the complete family of oriented endpoint distributions.
 * [Five letters](docs/five-letters.md) gives a new 26-site proof, a stronger run bound $138611/79650727$, an exact count of probabilities above a threshold and two step-five comparisons.

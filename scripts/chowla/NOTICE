@@ -1,0 +1,38 @@
+Local adaptations for Lean v4.37.0-rc2 under the Apache License 2.0.
+
+Vlado Vojdanovski, Ordinary Chowla correlations of all orders from Dirichlet GRH
+https://github.com/Vlado-V/ordinary-chowla/tree/eb022d3b81880c295389e55757edebb56e03eb8d
+The proof of the ordinary correlations under the primitive-character
+hypothesis, the pattern and local statements and their derivations are
+the work of the upstream author. chowla.json records the exact line edits.
+Solution.lean is copied to OrdinarySources.lean at build time. Unconditional
+changes its namespace and supplies a theorem proving the hypothesis.
+Application adapts the progression lower bound of Chowla/Paper/Patterns.lean.
+
+The upstream OAI directory includes 2,111 adapted modules from OpenAI,
+Quasipolynomial Bounds for Arithmetic Progressions, at
+https://github.com/openai/math/tree/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/OAI/Combinatorics/Progressions
+The Formal Conjectures primitive-character formulation and copyright are
+preserved in Chowla/GRH/Statement.lean. The upstream ErdosGRH code is derived
+from Rahil Banthia's grh-bridge-lean. See ERDOS-NOTICE.
+
+The proof of GRH for Dirichlet L-functions is the New.Main dependency
+closure of https://github.com/Goldbach-Proofs/binary-goldbach-chowla/tree/ed8973cdab5372e520a9be0f301d96791eddc615
+It includes the readable edition by Anthropic, PBC of Levent Alpöge's Lean
+proof. See GRH-NOTICE and GRH-ATTRIBUTION.md. The grh.json manifest selects
+the 802 required modules and records changes to names, imports, coercions and
+proofs for the new Lean and Mathlib versions. No Goldbach result is used here.
+
+The GRH manifest and build logic adapt the scripts of Brice Pouly's
+https://github.com/Vulkin-prog/reflected-liouville-patterns-lean/tree/1e8a414fd91d8a2b2ae825ec2d23511a2057c6c4/scripts/goldbach
+The harmonic comparison uses the interval identities of PrimeSums.lean and
+Windows.lean and adapts the summation method in LogTransfer.lean.in from
+https://github.com/Vulkin-prog/shifted-cofactor-cancellation-lean/tree/f891ac6f67b81e72327cc8dfdf5a9efa1ac7792c
+Both sources are under the Apache License 2.0.
+
+The local work proves compatibility of the two GRH conventions and applies
+the joined theorem to fixed congruence classes, real harmonic windows,
+affine sign laws, the canonical quartic, steps and signed reparametrizations.
+OpenAI Codex (GPT-6) prepared the ports, proof files and notes for Brice Pouly.
+There is no claim of endorsement or verification by any upstream author.
+See ../../LICENSE for the Apache License 2.0.
