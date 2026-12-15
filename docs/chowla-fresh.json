@@ -1,0 +1,32 @@
+{
+  "lean": "v4.37.0-rc2",
+  "mathlib": "0c200c9b54fe785fbaeea52be8f47c60245788bc",
+  "related_report_sha256": "a275b073e721263230237ca7fe638ef4678dd8b0b89bc7d96748378f9ebcda61",
+  "checked_sources": "391057a40e2a72ee0b917a390eaf07275331efa1",
+  "command": [
+    "leanchecker",
+    "--fresh",
+    "--verbose",
+    "Unconditional"
+  ],
+  "status": "accepted",
+  "exit_code": 0,
+  "log": [
+    "replaying Unconditional with --fresh"
+  ],
+  "sha256": {
+    "ZeroBridge": {
+      "lean": "680b301b7950d69f6fb65db6b1eb7566a2d03e9eb5ed7102c0d95fca67b06f5b",
+      "olean": "ebd5f3aff6ee9025cfa6ea30ce165acacc5439c26b337dd824dfc1165346c6d8"
+    },
+    "GRHBridge": {
+      "lean": "dea66cb27175121e7297bbc0cc0225bfdb9cb2a817d1257a2ca194f25ffa6934",
+      "olean": "72b56b98225768a746bc1ccce17db7af956d7e63a31a2f90d1d2c9c909c608be"
+    },
+    "Unconditional": {
+      "lean": "02d5327e2dd91c3bbe4b7f91209ca489248577f498bb95f9bf20034e4884f615",
+      "olean": "a5730e920d534e2d6badf65bbc10101550dc28c03bf8b34c95ec73bd301f7227"
+    }
+  },
+  "scope": "Replay from an empty kernel of Unconditional and its imported declarations. The three bridge modules matched both the source bytes and compiled objects of the build in chowla.json. Application was replayed separately. Compiled hashes describe this local run and are not portability requirements."
+}

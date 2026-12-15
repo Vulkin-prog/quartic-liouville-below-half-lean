@@ -103,3 +103,10 @@ modules, 49 axiom queries and replay of the application. Only
 The 59 statements in the [standard comparison](../Challenge.lean) are
 checked separately. They do not certify the large auxiliary build.
 No review or acceptance by Palomar is implied.
+
+An additional [fresh kernel replay](chowla-fresh.json) succeeded on
+`Unconditional` and its dependencies. It traverses the two imported
+proof developments, including the proof that discharges the zero hypothesis.
+The source files and compiled objects of all three bridges were byte-identical
+to the corresponding files used for the application replay. To repeat both
+checks together, use `--fresh` as described in the reproduction instructions.
